@@ -19,10 +19,21 @@
 
       <div class="hidden lg:flex items-center gap-7 text-[15px] text-slate-300">
         <a href="/#voor-wie" class="nav-link hover:text-white transition-colors">Voor wie</a>
-        <a href="/#diensten" class="nav-link hover:text-white transition-colors">Diensten</a>
-        <a href="/boekhouder-mkb.html" class="nav-link hover:text-white transition-colors">MKB</a>
+        <div class="relative group">
+          <a href="/#diensten" class="nav-link inline-flex items-center gap-1 hover:text-white transition-colors" aria-haspopup="true">Diensten <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity absolute left-1/2 -translate-x-1/2 top-full pt-4 z-50">
+            <div class="w-80 rounded-2xl border border-white/10 p-2 shadow-2xl shadow-black/50" style="background:rgba(12,21,36,0.98)">
+              <a href="/#pakketten" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding zzp &amp; eenmanszaak</span><span class="block text-xs text-slate-400">Vaste maandprijs vanaf &euro;85</span></a>
+              <a href="/boekhouder-mkb.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding MKB &amp; BV</span><span class="block text-xs text-slate-400">Loon, VPB, jaarrekening en DGA</span></a>
+              <a href="/financiering-aanvragen.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Financiering via Qredits</span><span class="block text-xs text-slate-400">Wij zijn intermediair van Qredits</span></a>
+              <a href="/jaarcijfers-hypotheek-zzp.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Jaarcijfers voor je hypotheek</span><span class="block text-xs text-slate-400">Snel en correct voor zzp en DGA</span></a>
+              <a href="/kennismaking.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Gratis kennismaking</span><span class="block text-xs text-slate-400">20 minuten, vrijblijvend</span></a>
+            </div>
+          </div>
+        </div>
         <a href="/#pakketten" class="nav-link hover:text-white transition-colors">Prijzen</a>
         <a href="/#werkwijze" class="nav-link hover:text-white transition-colors">Werkwijze</a>
+        <a href="/over-ons.html" class="nav-link hover:text-white transition-colors">Over ons</a>
         <a href="/blog/" class="nav-link hover:text-white transition-colors">Blog</a>
       </div>
 
@@ -41,10 +52,12 @@
   <div id="mobileMenu" class="hidden-menu lg:hidden absolute inset-x-0 top-[72px] glass-nav border-b border-white/10 px-5 py-6">
     <div class="flex flex-col gap-1 font-display font-semibold text-white text-lg">
       <a href="/#voor-wie" class="py-2.5 border-b border-white/10">Voor wie</a>
-      <a href="/#diensten" class="py-2.5 border-b border-white/10">Diensten</a>
-      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB</a>
       <a href="/#pakketten" class="py-2.5 border-b border-white/10">Prijzen</a>
+      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB &amp; BV</a>
+      <a href="/financiering-aanvragen.html" class="py-2.5 border-b border-white/10">Financiering via Qredits</a>
+      <a href="/jaarcijfers-hypotheek-zzp.html" class="py-2.5 border-b border-white/10">Jaarcijfers voor je hypotheek</a>
       <a href="/#werkwijze" class="py-2.5 border-b border-white/10">Werkwijze</a>
+      <a href="/over-ons.html" class="py-2.5 border-b border-white/10">Over ons</a>
       <a href="/blog/" class="py-2.5 border-b border-white/10">Blog</a>
       <a href="/#contact" class="py-2.5">Contact</a>
     </div>

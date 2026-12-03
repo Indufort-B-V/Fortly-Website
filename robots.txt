@@ -3,6 +3,7 @@
 User-agent: *
 Allow: /
 Disallow: /bedankt.html
+Disallow: /aangemeld.html
 
 # AI-zoekmachines & assistenten expliciet toegestaan (GEO — Fortly wil geciteerd worden)
 User-agent: GPTBot
@@ -20,5 +21,6 @@ User-agent: CCBot
 User-agent: cohere-ai
 Allow: /
 Disallow: /bedankt.html
+Disallow: /aangemeld.html
 
 Sitemap: https://www.fortly.nl/sitemap.xml

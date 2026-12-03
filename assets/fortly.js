@@ -12,11 +12,14 @@
       var closed = menu.classList.toggle('hidden-menu');
       btn.setAttribute('aria-expanded', String(!closed));
     });
-    menu.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () {
-        menu.classList.add('hidden-menu');
-        btn.setAttribute('aria-expanded', 'false');
-      });
+    function sluit() { menu.classList.add('hidden-menu'); btn.setAttribute('aria-expanded', 'false'); }
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', sluit); });
+    // Escape en tikken buiten het menu sluiten het ook
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.classList.contains('hidden-menu')) { sluit(); btn.focus(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!menu.classList.contains('hidden-menu') && !menu.contains(e.target) && !btn.contains(e.target)) sluit();
     });
   }
 
@@ -56,7 +59,7 @@
     gtag('event', 'cta_click', { doel: doel, plek: a.dataset.plek || (sec ? sec.id : 'onbekend'), pagina: path });
   });
 
-  var uitgesloten = ['/aanmelden.html', '/kennismaking.html', '/bedankt.html', '/financiering-aanvragen.html',
+  var uitgesloten = ['/aanmelden.html', '/kennismaking.html', '/bedankt.html', '/aangemeld.html', '/financiering-aanvragen.html',
                      '/boekhoudkantoor-verkopen.html', '/jaarcijfers-hypotheek-zzp.html'];
   if (uitgesloten.indexOf(path) > -1 || !('IntersectionObserver' in window)) return;
 
