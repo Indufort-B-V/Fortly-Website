@@ -42,11 +42,11 @@
   <meta property="og:image" content="https://www.fortly.nl/fortly_logo_kort.png" />
   <meta property="og:locale" content="nl_NL" />
 
-  <link rel="stylesheet" href="/assets/tailwind.css">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/fortly.css">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261203b">
 
   <!-- Structured Data: BreadcrumbList -->
   <script type="application/ld+json">
@@ -227,88 +227,104 @@
           <!-- Stap 2: gegevens -->
           <p class="mt-10 font-display font-semibold uppercase tracking-[0.18em] text-xs text-cyan">Stap 2: Jouw gegevens</p>
 
-          <form id="aanmeld-form" action="https://formspree.io/f/xkoaqnaz" method="POST" class="mt-5">
+          <form id="aanmeld-form" action="https://formspree.io/f/xkoaqnaz" method="POST" class="mt-5" novalidate>
             <!-- Hidden velden -->
             <input type="hidden" name="_subject" value="Nieuwe aanmelding via fortly.nl/aanmelden">
             <input type="hidden" name="pakket" id="pakket-hidden" value="Plus, €115/maand">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+            <input type="hidden" name="bron" id="f_bron" value="">
+            <input type="hidden" name="utm_source" id="f_utm_source" value="">
+            <input type="hidden" name="utm_medium" id="f_utm_medium" value="">
+            <input type="hidden" name="utm_campaign" id="f_utm_campaign" value="">
+            <input type="hidden" name="utm_term" id="f_utm_term" value="">
+            <input type="hidden" name="utm_content" id="f_utm_content" value="">
+            <input type="hidden" name="gclid" id="f_gclid" value="">
 
-            <div class="grid gap-4 sm:grid-cols-2">
+            <div class="space-y-4">
               <div>
-                <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="naam">Naam *</label>
-                <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder:text-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="naam" name="naam" type="text" placeholder="Jan de Vries" autocomplete="name" required>
+                <label class="block text-sm font-medium text-slate-200 mb-1.5" for="naam">Naam</label>
+                <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 text-[16px] text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all" id="naam" name="naam" type="text" placeholder="Jan de Vries" autocomplete="name" required>
               </div>
-              <div>
-                <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="bedrijfsnaam">Bedrijfsnaam *</label>
-                <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder:text-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="bedrijfsnaam" name="bedrijfsnaam" type="text" placeholder="De Vries Advies" autocomplete="organization" required>
-              </div>
-            </div>
-
-            <div class="mt-4 grid gap-4 sm:grid-cols-2">
-              <div>
-                <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="email">E-mailadres *</label>
-                <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder:text-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="email" name="email" type="email" placeholder="jan@bedrijf.nl" autocomplete="email" required>
-              </div>
-              <div>
-                <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="telefoon">Telefoonnummer *</label>
-                <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder:text-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="telefoon" name="telefoon" type="tel" placeholder="+31 6 12 34 56 78" autocomplete="tel" required>
-              </div>
-            </div>
-
-            <div class="mt-4 grid gap-4 sm:grid-cols-2">
-              <div>
-                <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="rechtsvorm">Rechtsvorm *</label>
-                <select class="w-full appearance-none rounded-xl bg-white/5 border border-white/10 px-4 py-3 pr-10 text-[15px] text-white focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="rechtsvorm" name="rechtsvorm" required style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 1rem center;">
-                  <option value="" class="bg-navy">Kies…</option>
-                  <option class="bg-navy">Eenmanszaak</option>
-                  <option class="bg-navy">ZZP</option>
-                  <option class="bg-navy">VOF</option>
-                  <option class="bg-navy">BV</option>
-                  <option class="bg-navy">Nog niet ingeschreven</option>
-                </select>
-              </div>
-              <div>
-                <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="kvk">KVK-nummer <span class="font-body font-normal normal-case tracking-normal text-slate-400">(optioneel)</span></label>
-                <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder:text-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="kvk" name="kvk" type="text" placeholder="12345678">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="block text-sm font-medium text-slate-200 mb-1.5" for="email">E-mailadres</label>
+                  <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 text-[16px] text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all" id="email" name="email" type="email" inputmode="email" placeholder="jan@bedrijf.nl" autocomplete="email" required>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-200 mb-1.5" for="telefoon">Telefoonnummer</label>
+                  <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 text-[16px] text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all" id="telefoon" name="telefoon" type="tel" inputmode="tel" placeholder="06 12 34 56 78" autocomplete="tel" required>
+                </div>
               </div>
             </div>
 
-            <div class="mt-4">
-              <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="huidige_boekhouder">Heb je al een boekhouder?</label>
-              <select class="w-full appearance-none rounded-xl bg-white/5 border border-white/10 px-4 py-3 pr-10 text-[15px] text-white focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="huidige_boekhouder" name="huidige_boekhouder" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 1rem center;">
-                <option value="" class="bg-navy">Kies…</option>
-                <option class="bg-navy">Nee, ik begin net</option>
-                <option class="bg-navy">Ja, ik wil overstappen</option>
-                <option class="bg-navy">Ik doe het nu zelf</option>
-              </select>
-            </div>
+            <fieldset class="mt-5">
+              <legend class="block text-sm font-medium text-slate-200 mb-1.5">Wat past bij jou? <span class="text-slate-500 font-normal">(optioneel)</span></legend>
+              <div class="mt-1 flex flex-wrap gap-2">
+                  <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="rechtsvorm" value="Ik ga starten" class="sr-only">Ik ga starten</label>
+                  <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="rechtsvorm" value="Eenmanszaak / zzp" class="sr-only">Eenmanszaak / zzp</label>
+                  <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="rechtsvorm" value="VOF" class="sr-only">VOF</label>
+                  <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="rechtsvorm" value="BV" class="sr-only">BV</label>
+                  <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="rechtsvorm" value="Weet ik nog niet" class="sr-only">Weet ik nog niet</label>
+              </div>
+            </fieldset>
 
-            <div class="mt-4">
-              <label class="block font-display font-semibold uppercase tracking-[0.1em] text-[11px] text-slate-300 mb-1.5" for="opmerkingen">Opmerkingen <span class="font-body font-normal normal-case tracking-normal text-slate-400">(optioneel)</span></label>
-              <textarea class="w-full resize-y rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder:text-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/25 transition-all" id="opmerkingen" name="opmerkingen" rows="3" placeholder="Vertel kort over je situatie of stel een vraag…"></textarea>
-            </div>
+            <details class="mt-5" id="meer-details">
+              <summary class="cursor-pointer list-none text-sm font-medium text-cyan hover:text-white transition-colors">+ Meer vertellen (optioneel): bedrijfsnaam, KvK, huidige boekhouder</summary>
+              <div class="mt-4 space-y-4">
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label class="block text-sm font-medium text-slate-200 mb-1.5" for="bedrijfsnaam">Bedrijfsnaam</label>
+                    <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 text-[16px] text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all" id="bedrijfsnaam" name="bedrijfsnaam" type="text" placeholder="De Vries Advies" autocomplete="organization">
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-slate-200 mb-1.5" for="kvk">KvK-nummer</label>
+                    <input class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 text-[16px] text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all" id="kvk" name="kvk" type="text" inputmode="numeric" maxlength="8" placeholder="12345678">
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-200 mb-1.5" for="huidige_boekhouder">Heb je al een boekhouder?</label>
+                  <select class="w-full appearance-none rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 pr-10 text-[16px] text-white focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all" id="huidige_boekhouder" name="huidige_boekhouder" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 1rem center;">
+                    <option value="" class="bg-navy">Kies&hellip;</option>
+                    <option class="bg-navy">Nee, ik begin net</option>
+                    <option class="bg-navy">Ja, ik wil overstappen</option>
+                    <option class="bg-navy">Ik doe het nu zelf</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-200 mb-1.5" for="opmerkingen">Opmerkingen</label>
+                  <textarea class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3.5 text-[16px] text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan/60 focus:ring-2 focus:ring-cyan/25 transition-all resize-y min-h-[88px]" id="opmerkingen" name="opmerkingen" rows="3" placeholder="Bijv. ik heb personeel, of ik wil per 1 januari overstappen."></textarea>
+                </div>
+              </div>
+            </details>
 
-            <button type="submit" class="btn-submit mt-7 inline-flex w-full justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all disabled:opacity-60">
-              Aanmelden bij Fortly &rarr;
-            </button>
-
+            <button type="submit" class="btn-submit mt-7 inline-flex w-full justify-center items-center gap-2 rounded-full px-7 py-4 text-[17px] font-semibold text-white bg-gradient-to-r from-accent to-violet shadow-lg shadow-accent/25 hover:brightness-110 transition-all disabled:opacity-60">Aanmelden bij Fortly &rarr;</button>
+            <p id="formError" role="alert" class="hidden mt-3 text-sm text-red-400 text-center"></p>
             <p class="mt-4 text-center text-sm text-slate-300">
               Je zit nergens aan vast. We nemen binnen &eacute;&eacute;n werkdag contact op.
             </p>
+            <p class="mt-2 text-center text-xs text-slate-500">We gebruiken je gegevens alleen om contact met je op te nemen over je aanmelding.</p>
           </form>
 
           <!-- Succes state -->
-          <div id="succes" class="hidden text-center py-12 px-2">
+          <div id="succes" class="hidden text-center py-12 px-2" tabindex="-1">
             <span class="grid place-items-center w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-accent to-violet text-white">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
             </span>
-            <h2 class="mt-5 font-display font-bold text-white text-2xl tracking-tight">Aanmelding ontvangen!</h2>
-            <p class="mt-2 text-slate-300 leading-relaxed">We nemen binnen &eacute;&eacute;n werkdag contact met je op.<br>Welkom bij Fortly!</p>
+            <h2 class="mt-5 font-display font-bold text-white text-2xl tracking-tight">Je aanmelding is binnen!</h2>
+            <p class="mt-2 text-slate-300 leading-relaxed max-w-md mx-auto">We nemen binnen &eacute;&eacute;n werkdag contact met je op om je pakket en startdatum af te stemmen. Heb je al een boekhouder, dan regelen wij de overstap.</p>
+            <p class="mt-4 text-sm text-slate-400">Vragen in de tussentijd? Bel <a href="tel:+31202611285" class="font-semibold text-white hover:text-cyan transition-colors">020 261 1285</a>.</p>
             <a href="/" class="mt-7 inline-flex justify-center items-center rounded-full glass px-6 py-3 font-semibold text-white hover:border-cyan/30 transition-all">&larr; Terug naar de website</a>
           </div>
         </div>
 
         <!-- ---------- SIDEBAR ---------- -->
         <aside class="flex flex-col gap-5">
+
+          <!-- Reviews -->
+          <div class="glass rounded-2xl px-5 py-5 flex flex-col items-center gap-3 text-center">
+            <p class="font-display font-semibold uppercase tracking-[0.18em] text-[11px] text-cyan">Beoordeeld door onze klanten</p>
+            <div class="trustoo-widget" data-id="aQNvt8loJ1aZLJ57m0sc52YczsYJA0ada2kao-qC6woN3g" data-language-code="nl" data-country-code="NL" data-badge="hidden" data-quote="default" data-size="small" data-type="landscape" data-border="none" data-theme="dark" data-background="transparent" data-google="default"></div>
+          </div>
 
           <!-- Wat je krijgt -->
           <div class="fade glass rounded-2xl p-6" data-delay="1">
@@ -433,42 +449,69 @@
 
   // Pre-selecteer pakket via URL parameter (?pakket=instap / plus / groei / bv)
   const params = new URLSearchParams(window.location.search);
-  const voorgeselecteerd = params.get('pakket');
-  if (voorgeselecteerd && ['instap', 'plus', 'groei', 'bv'].includes(voorgeselecteerd)) {
+  const voorgeselecteerd = (params.get('pakket') || '').toLowerCase();
+  if (['instap', 'plus', 'groei', 'bv'].includes(voorgeselecteerd)) {
     selectPakket(voorgeselecteerd);
   }
 
-  // Formulier submit
+  // Bron en campagne meesturen
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'].forEach(function (k) {
+    const el = document.getElementById('f_' + k); if (el) el.value = params.get(k) || '';
+  });
+  const bronEl = document.getElementById('f_bron');
+  if (bronEl) bronEl.value = params.get('utm_source') || document.referrer || 'direct';
+
+  // Formulier: eigen validatie, foutmelding in de pagina, geen dubbele verzending
   const form = document.getElementById('aanmeld-form');
+  const btn = form.querySelector('.btn-submit');
+  const btnHtml = btn.innerHTML;
+  const err = document.getElementById('formError');
+  function fout(tekst) {
+    err.textContent = tekst; err.classList.remove('hidden');
+    btn.innerHTML = btnHtml; btn.disabled = false;
+  }
+  function eersteFout() {
+    let eerste = null;
+    ['naam', 'email', 'telefoon'].forEach(function (id) {
+      const el = document.getElementById(id); const v = el.value.trim();
+      const fout = !v || (id === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))
+        || (id === 'telefoon' && v.replace(/[^0-9]/g, '').length < 9);
+      el.classList.toggle('border-red-400', fout);
+      el.setAttribute('aria-invalid', String(fout));
+      if (fout && !eerste) eerste = el;
+    });
+    return eerste;
+  }
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const btn = form.querySelector('.btn-submit');
+    if (btn.disabled) return;
+    err.classList.add('hidden');
+    const eerste = eersteFout();
+    if (eerste) { fout('Vul je naam, een geldig e-mailadres en telefoonnummer in.'); eerste.focus(); return; }
     btn.textContent = 'Bezig…';
     btn.disabled = true;
-
     try {
       const res = await fetch(form.action, {
         method: 'POST',
         body: new FormData(form),
         headers: { Accept: 'application/json' },
       });
-
       if (res.ok) {
         form.style.display = 'none';
-        document.getElementById('succes').classList.remove('hidden');
-        gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD' });
+        const ok = document.getElementById('succes'); ok.classList.remove('hidden'); ok.focus();
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD' });
+          gtag('event', 'generate_lead', { form: 'aanmelden', pakket: document.getElementById('pakket-hidden').value });
+        }
       } else {
-        btn.textContent = 'Aanmelden bij Fortly →';
-        btn.disabled = false;
-        alert('Er is iets misgegaan. Probeer het opnieuw of bel ons.');
+        fout('Er is iets misgegaan bij het versturen. Probeer het opnieuw of bel ons op 020 261 1285.');
       }
-    } catch (err) {
-      btn.textContent = 'Aanmelden bij Fortly →';
-      btn.disabled = false;
-      alert('Er is iets misgegaan. Probeer het opnieuw of bel ons.');
+    } catch (e2) {
+      fout('Er is iets misgegaan bij het versturen. Probeer het opnieuw of bel ons op 020 261 1285.');
     }
   });
 </script>
-<script src="/assets/fortly.js"></script>
+<script src="/assets/fortly.js?v=20261203b"></script>
+<script async src="https://static.trustoo.nl/widget/widget_v2.js"></script>
 </body>
 </html>

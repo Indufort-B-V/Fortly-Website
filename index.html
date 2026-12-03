@@ -48,13 +48,13 @@
   <meta name="twitter:image:alt" content="Fortly, online boekhouder voor ZZP en MKB in heel Nederland" />
   <link rel="icon" href="/favicon.jpg" type="image/jpeg">
 
-  <link rel="stylesheet" href="/assets/tailwind.css">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
 
 
-  <link rel="stylesheet" href="/assets/fortly.css">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261203b">
 
   <script type="application/ld+json">
   {
@@ -138,7 +138,7 @@
         {
           "@type": "Offer",
           "name": "Plus",
-          "description": "Boekhouding voor ZZP'ers en groeiende eenmanszaken tot 350 boekingen per jaar. Inclusief maandrapportage en cashflow-overzicht.",
+          "description": "Boekhouding voor ZZP'ers en groeiende eenmanszaken tot 350 boekingen per jaar. Inclusief kwartaalrapportage en cashflow-overzicht.",
           "price": "115.00",
           "priceCurrency": "EUR",
           "url": "https://www.fortly.nl/aanmelden.html?pakket=plus"
@@ -146,7 +146,7 @@
         {
           "@type": "Offer",
           "name": "Groei",
-          "description": "Boekhouding voor ZZP'ers en groeiende eenmanszaken tot 500 boekingen per jaar. Inclusief maandrapportage en cashflow-overzicht.",
+          "description": "Boekhouding voor ZZP'ers en groeiende eenmanszaken tot 500 boekingen per jaar. Inclusief kwartaalrapportage en cashflow-overzicht.",
           "price": "145.00",
           "priceCurrency": "EUR",
           "url": "https://www.fortly.nl/aanmelden.html?pakket=groei"
@@ -209,7 +209,7 @@
         "name": "Wat is inbegrepen in de boekhouding voor ZZP'ers?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Fortly verzorgt voor ZZP'ers de volledige boekhouding: verwerking van facturen en bonnetjes, kwartaal btw-aangifte, jaarlijkse IB-aangifte, een vaste aanspreekpersoon en proactieve signalering door onze controllers. Het Plus- en het Groei-pakket omvatten daarnaast maandelijkse rapportage en cashflow-overzichten."
+          "text": "Fortly verzorgt voor ZZP'ers de volledige boekhouding: verwerking van facturen en bonnetjes, kwartaal btw-aangifte, jaarlijkse IB-aangifte, een vaste aanspreekpersoon en proactieve signalering door onze controllers. Het Plus- en het Groei-pakket omvatten daarnaast een kwartaalrapportage en cashflow-overzicht."
         }
       },
       {
@@ -521,7 +521,7 @@
     <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-14 lg:gap-10 items-center">
 
-        <div class="fade min-w-0">
+        <div class="min-w-0">
           <span class="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-sm text-slate-300 max-w-full">
             <span class="h-2 w-2 rounded-full bg-cyan shrink-0"></span>
             Online boekhouder voor ZZP en MKB in heel Nederland
@@ -549,31 +549,17 @@
           <!-- static proof numbers -->
         </div>
 
-        <div class="relative fade sm:px-6 lg:px-0" data-delay="1">
+        <div class="relative sm:px-6 lg:px-0">
           <div class="glow" style="inset:0;filter:blur(90px);background:radial-gradient(circle at 50% 45%, rgba(34,211,238,.20), rgba(139,92,246,.14) 60%, transparent 70%);" aria-hidden="true"></div>
 
-          <!-- testimonial / trust card -->
-          <figure class="relative glass-strong rounded-3xl p-7 sm:p-8 max-w-sm mx-auto ring-1 ring-white/10 shadow-2xl shadow-black/50">
-            <div class="flex gap-1 text-amber-400" aria-hidden="true">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg>
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg>
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg>
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg>
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg>
-            </div>
-
-            <blockquote class="mt-5 text-lg sm:text-xl text-white leading-relaxed font-medium">
-              &ldquo;Ik bel en er neemt gewoon iemand op die mijn situatie kent. Geen callcenter, geen wisselende gezichten.&rdquo;
-            </blockquote>
-
-            <figcaption class="mt-7 flex items-center gap-3.5">
-              <span class="grid place-items-center w-11 h-11 rounded-full bg-gradient-to-br from-accent to-violet text-white font-display font-bold shrink-0" aria-hidden="true">JZ</span>
-              <span>
-                <span class="block text-sm font-semibold text-white">Jelle Z.</span>
-                <span class="block text-xs text-slate-300">klant van Fortly</span>
-              </span>
-            </figcaption>
-          </figure>
+          <!-- video: Fortly in 24 seconden -->
+          <div class="relative mx-auto max-w-xl rounded-3xl overflow-hidden ring-1 ring-white/15 shadow-2xl shadow-black/50 bg-ink aspect-video">
+            <video id="fortlyVideo" class="w-full h-full object-cover" src="/assets/video/fortly-video.mp4" poster="/assets/video/fortly-video-poster.jpg" muted loop playsinline preload="metadata" aria-label="Fortly in 24 seconden: boekhouding, aangiftes en een vaste boekhouder voor een vaste maandprijs"></video>
+            <button id="fortlyVideoSound" type="button" class="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-full glass-strong px-3.5 py-2 text-sm font-semibold text-white hover:border-cyan/30 transition-all" aria-pressed="false">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path data-wave d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" style="display:none"/><path data-mute d="m23 9-6 6M17 9l6 6"/></svg>
+              <span>Geluid aan</span>
+            </button>
+          </div>
 
           <!-- floating card: person -->
           <div class="float-soft absolute -top-14 left-0 sm:-left-4 glass-strong rounded-2xl shadow-xl shadow-black/40 px-4 py-3 hidden lg:flex items-center gap-3 max-w-[220px]">
@@ -638,24 +624,7 @@
     </div>
   </section>
 
-  <!-- ================= USP ================= -->
-  <section class="relative bg-navy pb-16 overflow-hidden">
-    <div class="relative z-10 mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center fade">
-      <h2 class="font-display font-bold text-white text-2xl sm:text-3xl tracking-tight">Ontzorging in de breedste zin van het woord</h2>
-      <p class="mt-4 text-slate-300 text-lg leading-relaxed">Wij regelen het. Van je boekhouding en aangiftes tot advies wanneer je het nodig hebt, zodat jij je hoofd leeg kunt houden en je kunt focussen op waar je goed in bent.</p>
-    </div>
-    <div class="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 mt-10 fade">
-      <div class="relative rounded-3xl overflow-hidden ring-1 ring-white/10 shadow-2xl shadow-black/40 bg-ink aspect-video">
-        <video id="fortlyVideo" class="w-full h-full object-cover" src="/assets/video/fortly-video.mp4" poster="/assets/video/fortly-video-poster.jpg" muted loop playsinline preload="metadata" aria-label="Fortly in 24 seconden: boekhouding, aangiftes en een vaste boekhouder voor een vaste maandprijs"></video>
-        <button id="fortlyVideoSound" type="button" class="absolute bottom-4 right-4 inline-flex items-center gap-2 rounded-full glass-strong px-4 py-2 text-sm font-semibold text-white hover:border-cyan/30 transition-all" aria-pressed="false">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path data-wave d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" style="display:none"/><path data-mute d="m23 9-6 6M17 9l6 6"/></svg>
-          <span>Geluid aan</span>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= VOOR WIE ================= -->
+  <!-- ================= VOOR WIE + DIENSTEN ================= -->
   <section id="voor-wie" class="relative bg-navy py-24 overflow-hidden">
     <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-xl fade">
@@ -665,76 +634,52 @@
       </div>
 
       <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        <article class="fade card-hover glass rounded-2xl p-6">
+        <a href="/kennismaking.html" class="group fade card-hover glass rounded-2xl p-6 flex flex-col">
           <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M4.9 4.9l2.8 2.8M2 12h4M4.9 19.1l2.8-2.8M12 22a6 6 0 0 0 6-6H6a6 6 0 0 0 6 6Z"/></svg></span>
           <h3 class="font-display font-semibold text-white text-lg">Starters</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Net begonnen? We leggen alles stap voor stap uit en zorgen dat je vanaf dag één goed staat.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6" data-delay="1">
+          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed flex-1">Net begonnen? We leggen alles stap voor stap uit en zorgen dat je vanaf dag één goed staat.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan">Plan een gratis gesprek <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a href="#pakketten" class="group fade card-hover glass rounded-2xl p-6 flex flex-col" data-delay="1">
           <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM5 21a7 7 0 0 1 14 0"/></svg></span>
           <h3 class="font-display font-semibold text-white text-lg">ZZP&#39;ers</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Focus op je vak, wij regelen je administratie en btw en houden je cijfers helder.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6" data-delay="2">
+          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed flex-1">Focus op je vak, wij regelen je administratie, btw en aangifte inkomstenbelasting.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan">Bekijk de pakketten <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a href="/boekhouder-mkb.html" class="group fade card-hover glass rounded-2xl p-6 flex flex-col" data-delay="2">
           <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg></span>
           <h3 class="font-display font-semibold text-white text-lg">MKB &amp; BV</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Met personeel, holding of als DGA: wij regelen loon, VPB en de juiste structuur.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6" data-delay="3">
+          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed flex-1">Met personeel, holding of als DGA: wij regelen loon, VPB en de juiste structuur.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan">Boekhouding voor het MKB <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a href="/kennismaking.html" class="group fade card-hover glass rounded-2xl p-6 flex flex-col" data-delay="3">
           <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4M21 6H9a4 4 0 0 0-4 4v1M7 22l-4-4 4-4M3 18h12a4 4 0 0 0 4-4v-1"/></svg></span>
           <h3 class="font-display font-semibold text-white text-lg">Overstappers</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Van een duurder accountantskantoor? Wij nemen je bestaande administratie volledig over.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= DIENSTEN ================= -->
-  <section id="diensten" class="relative bg-ink py-24 overflow-hidden">
-    <div class="glow" style="width:40rem;height:40rem;right:-16rem;top:-4rem;background:radial-gradient(circle,rgba(139,92,246,0.3),transparent 66%);opacity:0.16;" aria-hidden="true"></div>
-    <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-xl fade">
-        <p class="font-display font-semibold uppercase tracking-[0.18em] text-xs text-violet">Diensten</p>
-        <h2 class="mt-3 font-display font-bold text-white text-3xl sm:text-4xl tracking-tight">Alles voor je administratie, onder één dak</h2>
-        <p class="mt-3 text-slate-300">Van de dagelijkse boekhouding tot strategisch advies. Je kiest wat je nodig hebt, wij verzorgen de rest.</p>
+          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed flex-1">Van een duurder kantoor? Wij nemen je bestaande administratie volledig over.</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan">Bespreek je overstap <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
       </div>
 
-      <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <article class="fade card-hover glass rounded-2xl p-6">
-          <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
-          <h3 class="font-display font-semibold text-white text-lg">Administratie &amp; btw</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Je complete boekhouding verwerkt en op tijd, inclusief je btw-aangifte.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6" data-delay="1">
-          <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-          <h3 class="font-display font-semibold text-white text-lg">Jaarrekening &amp; aangifte</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Je jaarrekening en de aangifte inkomstenbelasting of vennootschapsbelasting, foutloos verzorgd.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6" data-delay="2">
-          <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11"/></svg></span>
-          <h3 class="font-display font-semibold text-white text-lg">Loonadministratie &amp; DGA</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Loonstroken, aangiftes en DGA-support, zodat jij en je personeel altijd goed zitten.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6">
-          <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span>
-          <h3 class="font-display font-semibold text-white text-lg">Holding- en structuuradvies</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">De juiste structuur voor je onderneming, fiscaal slim opgezet en toekomstbestendig.</p>
-        </article>
-        <article class="fade card-hover glass rounded-2xl p-6" data-delay="1">
-          <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2zM9 21h6"/></svg></span>
-          <h3 class="font-display font-semibold text-white text-lg">Advies op maat</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Actieve controllers die proactief meekijken en je op tijd wijzen op kansen en risico&#39;s.</p>
-        </article>
-        <article class="fade card-hover rounded-2xl p-6 flex flex-col justify-between gap-4" data-delay="2" style="background:linear-gradient(135deg,rgba(0,122,255,0.14),rgba(139,92,246,0.14));border:1px solid rgba(34,211,238,0.22);">
-          <div>
-            <h3 class="font-display font-semibold text-white text-lg leading-snug">Niet zeker wat je nodig hebt?</h3>
-            <p class="mt-1.5 text-slate-200 text-[15px] leading-relaxed">In een gratis gesprek van 20 minuten kijken we samen wat bij jou past.</p>
-          </div>
-          <a href="/kennismaking.html" class="inline-flex items-center gap-2 self-start rounded-full px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
-            Plan een gratis gesprek
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
+      <!-- Diensten, compact -->
+      <div id="diensten" class="mt-14 grid gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] items-start scroll-mt-28">
+        <div class="fade">
+          <p class="font-display font-semibold uppercase tracking-[0.18em] text-xs text-violet">Diensten</p>
+          <h3 class="mt-3 font-display font-bold text-white text-2xl sm:text-3xl tracking-tight">Alles voor je administratie, onder één dak</h3>
+          <ul class="mt-6 grid gap-x-8 gap-y-3.5 sm:grid-cols-2 text-[15px] leading-relaxed">
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="font-display font-semibold text-white">Administratie &amp; btw</span> <span class="text-slate-300">verwerkt en op tijd aangegeven.</span></span></li>
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="font-display font-semibold text-white">Jaarrekening &amp; aangifte</span> <span class="text-slate-300">inkomsten- of vennootschapsbelasting.</span></span></li>
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="font-display font-semibold text-white">Loonadministratie &amp; DGA</span> <span class="text-slate-300">loonstroken, loonaangifte en DGA-salaris.</span></span></li>
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="font-display font-semibold text-white">Holding- en structuuradvies</span> <span class="text-slate-300">fiscaal slim opgezet.</span></span></li>
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><span class="font-display font-semibold text-white">Proactief advies</span> <span class="text-slate-300">controllers die meekijken naar kansen en risico&#39;s.</span></span></li>
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><a href="/financiering-aanvragen.html" class="font-display font-semibold text-white underline decoration-cyan/40 underline-offset-4 hover:text-cyan transition-colors">Financiering aanvragen</a> <span class="text-slate-300">via Qredits, wij zijn intermediair.</span></span></li>
+            <li class="flex gap-3"><span><svg class="w-4 h-4 text-cyan shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><a href="/jaarcijfers-hypotheek-zzp.html" class="font-display font-semibold text-white underline decoration-cyan/40 underline-offset-4 hover:text-cyan transition-colors">Jaarcijfers voor je hypotheek</a> <span class="text-slate-300">snel en correct.</span></span></li>
+          </ul>
+        </div>
+        <div class="fade rounded-2xl p-6 sm:p-7 flex flex-col gap-4" data-delay="1" style="background:linear-gradient(135deg,rgba(0,122,255,0.14),rgba(139,92,246,0.14));border:1px solid rgba(34,211,238,0.22);">
+          <h3 class="font-display font-semibold text-white text-xl leading-snug">Niet zeker wat je nodig hebt?</h3>
+          <p class="text-slate-200 text-[15px] leading-relaxed">In een gratis gesprek van 20 minuten kijken we samen wat bij jou past. Op werkdagen bellen we je vaak al binnen 30 minuten.</p>
+          <a href="/kennismaking.html" class="group inline-flex items-center gap-2 self-start rounded-full px-6 py-3 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">Plan een gratis gesprek <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
@@ -770,7 +715,7 @@
           <ul class="mt-6 space-y-2.5 text-[15px] text-slate-200 flex-1">
             <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Alles uit Instap</li>
             <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Tot 350 boekingen per jaar</li>
-            <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Maandrapportage &amp; cashflow-overzicht</li>
+            <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Kwartaalrapportage &amp; cashflow-overzicht</li>
             <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Proactief advies</li>
           </ul>
           <a href="/aanmelden.html?pakket=plus" class="mt-8 inline-flex justify-center items-center rounded-full px-5 py-3 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">Kies Plus</a>
@@ -783,7 +728,7 @@
           <ul class="mt-6 space-y-2.5 text-[15px] text-slate-300 flex-1">
             <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Alles uit Instap</li>
             <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Tot 500 boekingen per jaar</li>
-            <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Maandrapportage &amp; cashflow-overzicht</li>
+            <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Kwartaalrapportage &amp; cashflow-overzicht</li>
             <li class="flex gap-2.5"><span class="text-cyan shrink-0">&#10003;</span> Proactief advies</li>
           </ul>
           <a href="/aanmelden.html?pakket=groei" class="mt-8 inline-flex justify-center items-center rounded-full glass px-5 py-3 font-semibold text-white hover:border-cyan/30 transition-all">Kies Groei</a>
@@ -840,6 +785,7 @@
               <div class="pt-1"><h3 class="font-display font-semibold text-white">Samen groeien</h3><p class="text-slate-300 text-[15px]">Doorlopend proactief advies dat je verder brengt.</p></div>
             </li>
           </ol>
+          <a href="/kennismaking.html" class="group mt-9 inline-flex items-center gap-2 rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">Begin met stap 1: plan je gratis kennismaking <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
@@ -850,9 +796,8 @@
     <div class="glow" style="width:34rem;height:34rem;right:-14rem;top:2rem;background:radial-gradient(circle,rgba(0,122,255,0.28),transparent 66%);opacity:0.16;" aria-hidden="true"></div>
     <div class="relative z-10 mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 fade">
       <p class="font-display font-semibold uppercase tracking-[0.18em] text-xs text-cyan">Waarom Fortly</p>
-      <h2 class="mt-3 font-display font-bold text-white text-3xl sm:text-4xl tracking-tight">Gebouwd door ondernemers, gedreven door resultaten</h2>
-      <p class="mt-5 text-slate-300 text-lg leading-relaxed">Fortly is een team van hands-on financi&euml;le professionals die echte ondernemersvraagstukken kennen. Onze ervaring als controllers bij groeiende bedrijven heeft ons geleerd hoe krachtig proactief advies en persoonlijk contact kunnen zijn.</p>
-      <p class="mt-4 text-slate-300 text-lg leading-relaxed">Die mindset vormt de basis van alles wat we bij Fortly doen: praktisch, scherp en gericht op resultaten. Wij leveren niet zomaar een boekhouding, wij bouwen een financieel fundament dat jouw bedrijf vooruit helpt.</p>
+      <h2 class="mt-3 font-display font-bold text-white text-3xl sm:text-4xl tracking-tight">Controllers die ondernemers kennen</h2>
+      <p class="mt-5 text-slate-300 text-lg leading-relaxed">Fortly is een team van hands-on financi&euml;le professionals. Als controllers bij groeiende bedrijven zagen we hoeveel proactief advies en persoonlijk contact opleveren. Dat doen we nu voor zzp en mkb. <a href="/over-ons.html" class="font-semibold text-cyan hover:text-white transition-colors">Lees meer over ons &rarr;</a></p>
       <blockquote class="mt-8 border-l-2 border-cyan/50 pl-5 text-white text-lg leading-relaxed">&ldquo;Bij grote kantoren ben je een dossiernummer. Bij Fortly ken je je boekhouder bij naam, en hij kent jou.&rdquo;</blockquote>
     </div>
   </section>
@@ -925,13 +870,14 @@
         </details>
         <details class="faq-item fade border-b border-white/10">
           <summary><h3 class="font-display font-semibold text-white text-lg">Moet ik als ZZP&#39;er btw afdragen?</h3></summary>
-          <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">In de meeste gevallen wel: draai je meer dan &euro;20.000 omzet per jaar, dan doe je meestal per kwartaal btw-aangifte. Onder die grens kun je kiezen voor de kleineondernemersregeling (KOR). Fortly verzorgt de btw-aangifte voor je en houdt de deadlines in de gaten.</p></div>
+          <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">Ja, als ondernemer ben je in principe btw-plichtig en doe je meestal per kwartaal btw-aangifte. Is je omzet lager dan &euro;20.000 per jaar, dan kun je kiezen voor de kleineondernemersregeling (KOR) en hoef je geen btw te rekenen. Fortly verzorgt de btw-aangifte voor je en houdt de deadlines in de gaten.</p></div>
         </details>
         <details class="faq-item fade border-b border-white/10">
           <summary><h3 class="font-display font-semibold text-white text-lg">Hoe snel krijg ik antwoord op een vraag?</h3></summary>
           <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">Altijd binnen &eacute;&eacute;n werkdag, van je eigen vaste boekhouder. We zijn bereikbaar op werkdagen van 9:00 tot 17:30 via <a href="mailto:contact@fortly.nl" class="font-semibold text-cyan hover:text-white transition-colors">contact@fortly.nl</a> of <a href="tel:+31202611285" class="font-semibold text-cyan hover:text-white transition-colors">020 261 1285</a>.</p></div>
         </details>
       </div>
+      <p class="fade mt-10 text-slate-300">Staat je vraag er niet tussen? <a href="/kennismaking.html" class="font-semibold text-cyan hover:text-white transition-colors">Stel hem in een gratis kennismaking van 20 minuten &rarr;</a></p>
     </div>
   </section>
 
@@ -942,11 +888,11 @@
       <h2 class="font-display font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight">Klaar om je administratie <span class="gradient-text">los te laten?</span></h2>
       <p class="mt-5 text-slate-300 text-lg">Een gratis kennismaking van 20 minuten. Vrijblijvend, en zonder verkooppraat.</p>
       <div class="mt-9 flex flex-col sm:flex-row gap-3.5 justify-center">
-        <a href="/aanmelden.html" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
-          Start nu
-        </a>
-        <a href="/kennismaking.html" class="inline-flex justify-center items-center rounded-full glass px-7 py-4 font-semibold text-white hover:border-cyan/30 transition-all">
+        <a href="/kennismaking.html" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
           Plan gratis kennismaking
+        </a>
+        <a href="/aanmelden.html" class="inline-flex justify-center items-center rounded-full glass px-7 py-4 font-semibold text-white hover:border-cyan/30 transition-all">
+          Direct aanmelden
         </a>
       </div>
       <div class="mt-10 grid gap-6 sm:grid-cols-3 max-w-2xl mx-auto text-left fade">
@@ -964,7 +910,9 @@
         </div>
       </div>
 
-      <div class="mt-12 max-w-xl mx-auto text-left fade">
+      <details class="mt-12 max-w-xl mx-auto text-left group/contact">
+        <summary class="cursor-pointer list-none text-center text-sm font-medium text-cyan hover:text-white transition-colors">Liever een vraag stellen via een formulier? <span class="underline underline-offset-4">Open het contactformulier</span></summary>
+      <div class="mt-6">
         <form id="contact-form" action="https://formspree.io/f/xgopbrbv" method="POST" class="glass-strong rounded-3xl p-7 sm:p-8 flex flex-col gap-5">
           <div>
             <label for="naam" class="block text-sm font-medium text-slate-300 mb-1.5">Naam</label>
@@ -991,6 +939,7 @@
           <p class="mt-2 text-slate-300">Je hoort binnen &eacute;&eacute;n werkdag van je vaste boekhouder.</p>
         </div>
       </div>
+      </details>
 
     </div>
   </section>
@@ -1035,7 +984,7 @@
   </div>
 </footer>
 
-<script src="/assets/fortly.js"></script>
+<script src="/assets/fortly.js?v=20261203b"></script>
 <script>
   // Homepagevideo: start gedempt zodra hij in beeld komt (browsers blokkeren autoplay met geluid),
   // pauzeert buiten beeld en respecteert 'minder beweging'. De knop zet het geluid aan of uit.
