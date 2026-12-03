@@ -554,7 +554,10 @@
 
           <!-- video: Fortly in 24 seconden -->
           <div class="relative mx-auto max-w-xl rounded-3xl overflow-hidden ring-1 ring-white/15 shadow-2xl shadow-black/50 bg-ink aspect-video">
-            <video id="fortlyVideo" class="w-full h-full object-cover" src="/assets/video/fortly-video.mp4" poster="/assets/video/fortly-video-poster.jpg" muted loop playsinline preload="metadata" aria-label="Fortly in 24 seconden: boekhouding, aangiftes en een vaste boekhouder voor een vaste maandprijs"></video>
+            <video id="fortlyVideo" class="w-full h-full object-cover" src="/assets/video/fortly-video.mp4" poster="/assets/video/fortly-video-poster.jpg" muted loop playsinline preload="none" aria-label="Fortly in 24 seconden: boekhouding, aangiftes en een vaste boekhouder voor een vaste maandprijs"></video>
+            <button id="fortlyVideoPlay" type="button" class="absolute inset-0 grid place-items-center bg-ink/20 hover:bg-ink/10 transition-colors" aria-label="Video afspelen: Fortly in 24 seconden">
+              <span class="inline-flex items-center gap-2.5 rounded-full bg-white/95 pl-4 pr-5 py-3 font-display font-semibold text-ink shadow-xl shadow-black/40"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Bekijk in 24 seconden</span>
+            </button>
             <button id="fortlyVideoSound" type="button" class="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-full glass-strong px-3.5 py-2 text-sm font-semibold text-white hover:border-cyan/30 transition-all" aria-pressed="false">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path data-wave d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" style="display:none"/><path data-mute d="m23 9-6 6M17 9l6 6"/></svg>
               <span>Geluid aan</span>
@@ -986,25 +989,41 @@
 
 <script src="/assets/fortly.js?v=20261203b"></script>
 <script>
-  // Homepagevideo: start gedempt zodra hij in beeld komt (browsers blokkeren autoplay met geluid),
-  // pauzeert buiten beeld en respecteert 'minder beweging'. De knop zet het geluid aan of uit.
+  // Homepagevideo. Desktop: start gedempt zodra hij in beeld is en pauzeert erbuiten.
+  // Mobiel, databesparing of 'minder beweging': niets automatisch laden (1,8 MB), alleen de poster
+  // met een afspeelknop; tikken speelt de video af met geluid.
   (function () {
     var v = document.getElementById('fortlyVideo'), btn = document.getElementById('fortlyVideoSound');
+    var play = document.getElementById('fortlyVideoPlay');
     if (!v || !btn) return;
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) v.setAttribute('controls', '');
-    if (!reduce && 'IntersectionObserver' in window) {
+    var conn = navigator.connection || {};
+    var auto = !reduce && window.matchMedia('(min-width: 640px)').matches && !conn.saveData
+      && !/(^|-)2g$/.test(conn.effectiveType || '');
+    function setSound(aan) {
+      v.muted = !aan;
+      btn.setAttribute('aria-pressed', String(aan));
+      btn.querySelector('span').textContent = aan ? 'Geluid uit' : 'Geluid aan';
+      btn.querySelector('[data-wave]').style.display = aan ? '' : 'none';
+      btn.querySelector('[data-mute]').style.display = aan ? 'none' : '';
+    }
+    if (auto && 'IntersectionObserver' in window) {
+      if (play) play.hidden = true;
       new IntersectionObserver(function (entries) {
         entries.forEach(function (e) { if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); } });
       }, { threshold: 0.4 }).observe(v);
+    } else {
+      v.preload = 'none';
+      btn.hidden = true;
+      if (play) play.addEventListener('click', function () {
+        play.hidden = true; btn.hidden = false;
+        setSound(true); v.play();
+        if (typeof gtag === 'function') gtag('event', 'video_play', { video: 'homepage', plek: 'hero' });
+      });
     }
     btn.addEventListener('click', function () {
-      v.muted = !v.muted;
+      setSound(v.muted);
       if (!v.muted) { v.currentTime = 0; v.play(); }
-      btn.setAttribute('aria-pressed', String(!v.muted));
-      btn.querySelector('span').textContent = v.muted ? 'Geluid aan' : 'Geluid uit';
-      btn.querySelector('[data-wave]').style.display = v.muted ? 'none' : '';
-      btn.querySelector('[data-mute]').style.display = v.muted ? '' : 'none';
       if (!v.muted && typeof gtag === 'function') gtag('event', 'video_sound_on', { video: 'homepage' });
     });
   })();
