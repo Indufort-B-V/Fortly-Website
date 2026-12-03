@@ -37,6 +37,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.fortly.nl/kennismaking.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/kennismaking.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.fortly.nl/over-ons.html</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/over-ons.html"/>
     <lastmod>2026-07-14</lastmod>
