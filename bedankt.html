@@ -26,13 +26,14 @@
   <meta name="description" content="Bedankt dat je klant bent geworden bij Fortly. We nemen snel contact met je op." />
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://www.fortly.nl/bedankt.html" />
-  <link rel="icon" href="/favicon.jpg" type="image/jpeg">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203b">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/fortly.css?v=20261203b">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261203c">
 </head>
 
 <body class="font-body antialiased">
@@ -57,10 +58,21 @@
 
       <div class="hidden lg:flex items-center gap-7 text-[15px] text-slate-300">
         <a href="/#voor-wie" class="nav-link hover:text-white transition-colors">Voor wie</a>
-        <a href="/#diensten" class="nav-link hover:text-white transition-colors">Diensten</a>
-        <a href="/boekhouder-mkb.html" class="nav-link hover:text-white transition-colors">MKB</a>
+        <div class="relative group">
+          <a href="/#diensten" class="nav-link inline-flex items-center gap-1 hover:text-white transition-colors" aria-haspopup="true">Diensten <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity absolute left-1/2 -translate-x-1/2 top-full pt-4 z-50">
+            <div class="w-80 rounded-2xl border border-white/10 p-2 shadow-2xl shadow-black/50" style="background:rgba(12,21,36,0.98)">
+              <a href="/#pakketten" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding zzp &amp; eenmanszaak</span><span class="block text-xs text-slate-400">Vaste maandprijs vanaf &euro;85</span></a>
+              <a href="/boekhouder-mkb.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding MKB &amp; BV</span><span class="block text-xs text-slate-400">Loon, VPB, jaarrekening en DGA</span></a>
+              <a href="/financiering-aanvragen.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Financiering via Qredits</span><span class="block text-xs text-slate-400">Wij zijn intermediair van Qredits</span></a>
+              <a href="/jaarcijfers-hypotheek-zzp.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Jaarcijfers voor je hypotheek</span><span class="block text-xs text-slate-400">Snel en correct voor zzp en DGA</span></a>
+              <a href="/kennismaking.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Gratis kennismaking</span><span class="block text-xs text-slate-400">20 minuten, vrijblijvend</span></a>
+            </div>
+          </div>
+        </div>
         <a href="/#pakketten" class="nav-link hover:text-white transition-colors">Prijzen</a>
         <a href="/#werkwijze" class="nav-link hover:text-white transition-colors">Werkwijze</a>
+        <a href="/over-ons.html" class="nav-link hover:text-white transition-colors">Over ons</a>
         <a href="/blog/" class="nav-link hover:text-white transition-colors">Blog</a>
       </div>
 
@@ -79,10 +91,12 @@
   <div id="mobileMenu" class="hidden-menu lg:hidden absolute inset-x-0 top-[72px] glass-nav border-b border-white/10 px-5 py-6">
     <div class="flex flex-col gap-1 font-display font-semibold text-white text-lg">
       <a href="/#voor-wie" class="py-2.5 border-b border-white/10">Voor wie</a>
-      <a href="/#diensten" class="py-2.5 border-b border-white/10">Diensten</a>
-      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB</a>
       <a href="/#pakketten" class="py-2.5 border-b border-white/10">Prijzen</a>
+      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB &amp; BV</a>
+      <a href="/financiering-aanvragen.html" class="py-2.5 border-b border-white/10">Financiering via Qredits</a>
+      <a href="/jaarcijfers-hypotheek-zzp.html" class="py-2.5 border-b border-white/10">Jaarcijfers voor je hypotheek</a>
       <a href="/#werkwijze" class="py-2.5 border-b border-white/10">Werkwijze</a>
+      <a href="/over-ons.html" class="py-2.5 border-b border-white/10">Over ons</a>
       <a href="/blog/" class="py-2.5 border-b border-white/10">Blog</a>
       <a href="/#contact" class="py-2.5">Contact</a>
     </div>
@@ -106,23 +120,23 @@
     <div class="relative z-10 mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
 
       <!-- Vinkje -->
-      <div class="fade grid place-items-center mx-auto mb-8 w-[88px] h-[88px] rounded-full bg-cyan/10 border border-cyan/25 text-cyan">
+      <div class="grid place-items-center mx-auto mb-8 w-[88px] h-[88px] rounded-full bg-cyan/10 border border-cyan/25 text-cyan">
         <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polyline points="20 6 9 17 4 12"/>
         </svg>
       </div>
 
-      <p class="fade font-display font-semibold uppercase tracking-[0.18em] text-xs text-cyan" data-delay="1">Welkom bij Fortly</p>
+      <p class="font-display font-semibold uppercase tracking-[0.18em] text-xs text-cyan" data-delay="1">Welkom bij Fortly</p>
 
-      <h1 class="fade mt-3 font-display font-bold text-white leading-[1.07] tracking-tight text-[2.4rem] sm:text-5xl lg:text-6xl" data-delay="1">
+      <h1 class="mt-3 font-display font-bold text-white leading-[1.07] tracking-tight text-[2.4rem] sm:text-5xl lg:text-6xl" data-delay="1">
         Bedankt dat je <span class="gradient-text">klant bent!</span>
       </h1>
 
-      <p class="fade mt-6 text-lg text-slate-300 leading-relaxed max-w-xl mx-auto" data-delay="2">
+      <p class="mt-6 text-lg text-slate-300 leading-relaxed max-w-xl mx-auto" data-delay="2">
         We zijn blij je aan boord te hebben. Je administratie is in goede handen, wij zorgen dat je nergens meer aan hoeft te denken.
       </p>
 
-      <div class="fade mt-9 flex flex-col sm:flex-row gap-3.5 justify-center" data-delay="3">
+      <div class="mt-9 flex flex-col sm:flex-row gap-3.5 justify-center" data-delay="3">
         <a href="/#contact" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
           Neem contact op
         </a>
@@ -224,11 +238,12 @@
     <div class="space-y-2">
       <p class="text-xs text-slate-300">Joan Muyskenweg 82, 1114 AN Amsterdam &middot; KvK 42002566 &middot; <a href="mailto:contact@fortly.nl" class="hover:text-cyan transition-colors">contact@fortly.nl</a> &middot; <a href="tel:+31202611285" class="hover:text-cyan transition-colors">020 261 1285</a></p>
       <p class="text-xs text-slate-400">&copy; <span id="year">2026</span> Fortly. Alle rechten voorbehouden.</p>
-      <p class="text-xs text-slate-600">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-300 transition-colors">Indufort Consulting</a></p>
+      <p class="text-xs text-slate-400">Intermediair van Qredits: <a href="/financiering-aanvragen.html" class="underline underline-offset-2 hover:text-slate-200 transition-colors">financiering aanvragen via Fortly</a></p>
+      <p class="text-xs text-slate-400">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-200 transition-colors">Indufort Consulting</a></p>
     </div>
   </div>
 </footer>
 
-<script src="/assets/fortly.js?v=20261203b"></script>
+<script src="/assets/fortly.js?v=20261203c"></script>
 </body>
 </html>

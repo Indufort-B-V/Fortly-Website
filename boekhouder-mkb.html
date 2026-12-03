@@ -46,15 +46,16 @@
   <meta name="twitter:description" content="Boekhouder en administratiekantoor voor het MKB. Loonadministratie, VPB, jaarrekening, DGA-salaris en holdingstructuur." />
   <meta name="twitter:image" content="https://www.fortly.nl/fortly_logo_kort.png" />
   <meta name="twitter:image:alt" content="Fortly, boekhouder voor het MKB in heel Nederland" />
-  <link rel="icon" href="/favicon.jpg" type="image/jpeg">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203b">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 
-  <link rel="stylesheet" href="/assets/fortly.css?v=20261203b">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261203c">
 
   <!-- Structured Data: BreadcrumbList -->
   <script type="application/ld+json">
@@ -135,7 +136,7 @@
       "price": "200.00",
       "priceCurrency": "EUR",
       "url": "https://www.fortly.nl/aanmelden.html?pakket=bv",
-      "description": "Volledige boekhouding voor MKB-bedrijven met personeel, BV's en DGA's. Inclusief VPB, jaarrekening, loonadministratie, WKR, DGA-salaris en onbeperkte boekingen."
+      "description": "Volledige boekhouding voor MKB-bedrijven met personeel, BV's en DGA's. Inclusief VPB, jaarrekening, loonadministratie, WKR, DGA-salaris en onbeperkt aantal facturen en bonnen."
     }
   }
   </script>
@@ -154,12 +155,12 @@
       {
         "@type": "Question",
         "name": "Wat kost een boekhouder voor het MKB in heel Nederland?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Voor MKB-bedrijven met personeel, een BV of een holdingstructuur rekent Fortly een vaste maandprijs vanaf 200 euro (excl. btw) voor het MKB & BV / DGA-pakket. Dit is inclusief onbeperkte boekingen, maandelijkse btw-aangifte, VPB-aangifte, jaarrekening, loonadministratie en DGA-salaris. Geen uurtarieven en geen verrassingen achteraf."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Voor MKB-bedrijven met personeel, een BV of een holdingstructuur rekent Fortly een vaste maandprijs vanaf 200 euro (excl. btw) voor het MKB & BV / DGA-pakket. Dit is inclusief onbeperkt aantal facturen en bonnen, maandelijkse btw-aangifte, VPB-aangifte, jaarrekening, loonadministratie en DGA-salaris. Geen uurtarieven en geen verrassingen achteraf."}
       },
       {
         "@type": "Question",
         "name": "Doet Fortly ook boekhouding voor een holding- of BV-structuur?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Ja. Fortly verzorgt de boekhouding voor MKB-bedrijven met een holdingstructuur of meerdere BV's. We doen de VPB-aangifte en jaarrekening per entiteit, adviseren over een management-BV en een fiscaal optimaal DGA-salaris, en denken mee over de opbouw van je structuur. Dit valt onder het MKB & BV / DGA-pakket met onbeperkte boekingen."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja. Fortly verzorgt de boekhouding voor MKB-bedrijven met een holdingstructuur of meerdere BV's. We doen de VPB-aangifte en jaarrekening per entiteit, adviseren over een management-BV en een fiscaal optimaal DGA-salaris, en denken mee over de opbouw van je structuur. Dit valt onder het MKB & BV / DGA-pakket met onbeperkt aantal facturen en bonnen."}
       },
       {
         "@type": "Question",
@@ -198,10 +199,21 @@
 
       <div class="hidden lg:flex items-center gap-7 text-[15px] text-slate-300">
         <a href="/#voor-wie" class="nav-link hover:text-white transition-colors">Voor wie</a>
-        <a href="/#diensten" class="nav-link hover:text-white transition-colors">Diensten</a>
-        <a href="/boekhouder-mkb.html" class="nav-link hover:text-white transition-colors">MKB</a>
+        <div class="relative group">
+          <a href="/#diensten" class="nav-link inline-flex items-center gap-1 hover:text-white transition-colors" aria-haspopup="true">Diensten <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity absolute left-1/2 -translate-x-1/2 top-full pt-4 z-50">
+            <div class="w-80 rounded-2xl border border-white/10 p-2 shadow-2xl shadow-black/50" style="background:rgba(12,21,36,0.98)">
+              <a href="/#pakketten" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding zzp &amp; eenmanszaak</span><span class="block text-xs text-slate-400">Vaste maandprijs vanaf &euro;85</span></a>
+              <a href="/boekhouder-mkb.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding MKB &amp; BV</span><span class="block text-xs text-slate-400">Loon, VPB, jaarrekening en DGA</span></a>
+              <a href="/financiering-aanvragen.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Financiering via Qredits</span><span class="block text-xs text-slate-400">Wij zijn intermediair van Qredits</span></a>
+              <a href="/jaarcijfers-hypotheek-zzp.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Jaarcijfers voor je hypotheek</span><span class="block text-xs text-slate-400">Snel en correct voor zzp en DGA</span></a>
+              <a href="/kennismaking.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Gratis kennismaking</span><span class="block text-xs text-slate-400">20 minuten, vrijblijvend</span></a>
+            </div>
+          </div>
+        </div>
         <a href="/#pakketten" class="nav-link hover:text-white transition-colors">Prijzen</a>
         <a href="/#werkwijze" class="nav-link hover:text-white transition-colors">Werkwijze</a>
+        <a href="/over-ons.html" class="nav-link hover:text-white transition-colors">Over ons</a>
         <a href="/blog/" class="nav-link hover:text-white transition-colors">Blog</a>
       </div>
 
@@ -220,10 +232,12 @@
   <div id="mobileMenu" class="hidden-menu lg:hidden absolute inset-x-0 top-[72px] glass-nav border-b border-white/10 px-5 py-6">
     <div class="flex flex-col gap-1 font-display font-semibold text-white text-lg">
       <a href="/#voor-wie" class="py-2.5 border-b border-white/10">Voor wie</a>
-      <a href="/#diensten" class="py-2.5 border-b border-white/10">Diensten</a>
-      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB</a>
       <a href="/#pakketten" class="py-2.5 border-b border-white/10">Prijzen</a>
+      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB &amp; BV</a>
+      <a href="/financiering-aanvragen.html" class="py-2.5 border-b border-white/10">Financiering via Qredits</a>
+      <a href="/jaarcijfers-hypotheek-zzp.html" class="py-2.5 border-b border-white/10">Jaarcijfers voor je hypotheek</a>
       <a href="/#werkwijze" class="py-2.5 border-b border-white/10">Werkwijze</a>
+      <a href="/over-ons.html" class="py-2.5 border-b border-white/10">Over ons</a>
       <a href="/blog/" class="py-2.5 border-b border-white/10">Blog</a>
       <a href="/#contact" class="py-2.5">Contact</a>
     </div>
@@ -238,7 +252,7 @@
   <!-- ================= HERO ================= -->
   <section class="relative overflow-hidden pt-[130px] pb-20 lg:pt-[160px] lg:pb-28">
     <div class="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
-      <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-4.0.3&fit=crop&w=1920&q=70&fm=webp');"></div>
+      <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-4.0.3&fit=crop&q=70&fm=webp&w=1280" srcset="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-4.0.3&fit=crop&q=70&fm=webp&w=640 640w, https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-4.0.3&fit=crop&q=70&fm=webp&w=1080 1080w, https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-4.0.3&fit=crop&q=70&fm=webp&w=1600 1600w, https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-4.0.3&fit=crop&q=70&fm=webp&w=1920 1920w" sizes="100vw" alt="" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high" decoding="async">
       <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(12,21,34,0.68) 0%, rgba(14,25,42,0.82) 55%, #14243A 100%);"></div>
       <div class="absolute inset-0" style="background:radial-gradient(ellipse 62% 55% at 52% 34%, rgba(0,122,255,0.16) 0%, transparent 66%);"></div>
       <div class="absolute inset-0" style="background:radial-gradient(ellipse 62% 55% at 52% 34%, rgba(0,122,255,0.16) 0%, transparent 66%);"></div>
@@ -247,7 +261,7 @@
     </div>
 
     <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl fade min-w-0">
+      <div class="max-w-3xl min-w-0">
         <span class="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-sm text-slate-300 max-w-full">
           <span class="h-2 w-2 rounded-full bg-cyan shrink-0"></span>
           Boekhouder voor het MKB
@@ -262,7 +276,7 @@
         </p>
 
         <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
-          <a href="/kennismaking.html" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
+          <a href="/kennismaking.html?situatie=bv" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
             Plan een gratis kennismaking
           </a>
           <a href="/#pakketten" class="inline-flex justify-center items-center rounded-full glass px-7 py-4 font-semibold text-white hover:border-cyan/30 transition-all">
@@ -294,7 +308,7 @@
       <div class="callout fade glass-strong rounded-3xl px-6 sm:px-10 py-8 -mt-6 relative shadow-2xl shadow-black/40">
         <p class="font-display font-semibold uppercase tracking-[0.18em] text-xs text-cyan">Kort antwoord</p>
         <p class="mt-3 text-slate-300 text-[15px] sm:text-base leading-relaxed">
-          Fortly is een boekhouder en administratiekantoor voor het MKB in heel Nederland en heel Nederland. Voor bedrijven met personeel, een BV of een holding verzorgen we de loonadministratie (loonstroken, loonaangifte, WKR), de vennootschapsbelasting (VPB), de jaarrekening en het DGA-salaris. Je betaalt een vaste maandprijs vanaf &euro;200 (excl. btw) via het MKB &amp; BV / DGA-pakket, met onbeperkte boekingen en een vaste persoonlijke aanspreekpersoon. Overstappen van je huidige accountant kan op elk moment; wij nemen je administratie volledig over.
+          Fortly is een boekhouder en administratiekantoor voor het MKB in heel Nederland. Voor bedrijven met personeel, een BV of een holding verzorgen we de loonadministratie (loonstroken, loonaangifte, WKR), de vennootschapsbelasting (VPB), de jaarrekening en het DGA-salaris. Je betaalt een vaste maandprijs vanaf &euro;200 (excl. btw) via het MKB &amp; BV / DGA-pakket, met onbeperkt aantal facturen en bonnen en een vaste persoonlijke aanspreekpersoon. Overstappen van je huidige accountant kan op elk moment; wij nemen je administratie volledig over.
         </p>
       </div>
     </div>
@@ -390,7 +404,7 @@
         <article class="fade card-hover glass rounded-2xl p-6">
           <span class="grid place-items-center w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/20 text-cyan mb-4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
           <h3 class="font-display font-semibold text-white text-lg">Btw &amp; administratie</h3>
-          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Verwerking van je facturen en bonnen en de maandelijkse of kwartaal btw-aangifte. Onbeperkte boekingen, dus je groeit zonder meerkosten.</p>
+          <p class="mt-1.5 text-slate-300 text-[15px] leading-relaxed">Verwerking van je facturen en bonnen en de maandelijkse of kwartaal btw-aangifte. Onbeperkt aantal facturen en bonnen, dus je groeit zonder meerkosten.</p>
         </article>
 
         <article class="fade card-hover glass rounded-2xl p-6" data-delay="1">
@@ -421,7 +435,7 @@
       </p>
 
       <p class="mt-5 text-slate-300 text-lg leading-relaxed">
-        Onbeperkte boekingen, maandelijkse btw-aangifte, VPB, jaarrekening, loonadministratie, WKR en DGA-salaris. Inclusief een vaste aanspreekpersoon en proactieve heads-ups van onze controllers.
+        Onbeperkt aantal facturen en bonnen, maandelijkse btw-aangifte, VPB, jaarrekening, loonadministratie, WKR en DGA-salaris. Inclusief een vaste aanspreekpersoon en proactieve heads-ups van onze controllers.
       </p>
 
       <div class="mt-9 flex flex-col sm:flex-row gap-3.5 justify-center">
@@ -451,11 +465,11 @@
         </details>
         <details class="faq-item fade border-b border-white/10">
           <summary><h3 class="font-display font-semibold text-white text-lg">Wat kost een boekhouder voor het MKB in heel Nederland?</h3></summary>
-          <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">Voor MKB-bedrijven met personeel, een BV of een holdingstructuur reken je een vaste maandprijs vanaf &euro;200 (excl. btw) voor het MKB &amp; BV / DGA-pakket. Dit is inclusief onbeperkte boekingen, maandelijkse btw-aangifte, VPB-aangifte, jaarrekening, loonadministratie en DGA-salaris. Geen uurtarieven en geen verrassingen achteraf.</p></div>
+          <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">Voor MKB-bedrijven met personeel, een BV of een holdingstructuur reken je een vaste maandprijs vanaf &euro;200 (excl. btw) voor het MKB &amp; BV / DGA-pakket. Dit is inclusief onbeperkt aantal facturen en bonnen, maandelijkse btw-aangifte, VPB-aangifte, jaarrekening, loonadministratie en DGA-salaris. Geen uurtarieven en geen verrassingen achteraf.</p></div>
         </details>
         <details class="faq-item fade border-b border-white/10">
           <summary><h3 class="font-display font-semibold text-white text-lg">Doet Fortly ook boekhouding voor een holding- of BV-structuur?</h3></summary>
-          <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">Ja. Fortly verzorgt de boekhouding voor MKB-bedrijven met een holdingstructuur of meerdere BV&#39;s. We doen de VPB-aangifte en jaarrekening per entiteit, adviseren over een management-BV en een fiscaal optimaal DGA-salaris, en denken mee over de opbouw van je structuur. Dit valt onder het MKB &amp; BV / DGA-pakket met onbeperkte boekingen.</p></div>
+          <div class="faq-answer"><p class="mt-2 text-slate-300 text-[15px] leading-relaxed">Ja. Fortly verzorgt de boekhouding voor MKB-bedrijven met een holdingstructuur of meerdere BV&#39;s. We doen de VPB-aangifte en jaarrekening per entiteit, adviseren over een management-BV en een fiscaal optimaal DGA-salaris, en denken mee over de opbouw van je structuur. Dit valt onder het MKB &amp; BV / DGA-pakket met onbeperkt aantal facturen en bonnen.</p></div>
         </details>
         <details class="faq-item fade border-b border-white/10">
           <summary><h3 class="font-display font-semibold text-white text-lg">Wanneer is het slim om van eenmanszaak naar een BV over te stappen?</h3></summary>
@@ -468,7 +482,7 @@
       </div>
 
       <div class="mt-12 text-center fade">
-        <a href="/kennismaking.html" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
+        <a href="/kennismaking.html?situatie=bv" class="inline-flex justify-center items-center rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
           Plan een gratis kennismaking
         </a>
       </div>
@@ -584,11 +598,12 @@
     <div class="space-y-2">
       <p class="text-xs text-slate-300">Joan Muyskenweg 82, 1114 AN Amsterdam &middot; KvK 42002566 &middot; <a href="mailto:contact@fortly.nl" class="hover:text-cyan transition-colors">contact@fortly.nl</a> &middot; <a href="tel:+31202611285" class="hover:text-cyan transition-colors">020 261 1285</a></p>
       <p class="text-xs text-slate-400">&copy; <span id="year">2026</span> Fortly. Alle rechten voorbehouden.</p>
-      <p class="text-xs text-slate-600">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-300 transition-colors">Indufort Consulting</a></p>
+      <p class="text-xs text-slate-400">Intermediair van Qredits: <a href="/financiering-aanvragen.html" class="underline underline-offset-2 hover:text-slate-200 transition-colors">financiering aanvragen via Fortly</a></p>
+      <p class="text-xs text-slate-400">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-200 transition-colors">Indufort Consulting</a></p>
     </div>
   </div>
 </footer>
 
-<script src="/assets/fortly.js?v=20261203b"></script>
+<script src="/assets/fortly.js?v=20261203c"></script>
 </body>
 </html>

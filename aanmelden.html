@@ -22,7 +22,8 @@
     }, 2500);
   </script>
   <title>Aanmelden | Fortly, Boekhouder voor ZZP &amp; MKB vanaf €85/maand</title>
-  <link rel="icon" href="/favicon.jpg" type="image/jpeg">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="canonical" href="https://www.fortly.nl/aanmelden.html" />
   <meta name="description" content="Meld je aan bij Fortly en start met een vaste boekhouder. Kies je pakket (€85, €115, €145 of €200/maand excl. btw), wij bellen binnen één werkdag." />
   <meta name="robots" content="index, follow" />
@@ -42,11 +43,11 @@
   <meta property="og:image" content="https://www.fortly.nl/fortly_logo_kort.png" />
   <meta property="og:locale" content="nl_NL" />
 
-  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203b">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/fortly.css?v=20261203b">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261203c">
 
   <!-- Structured Data: BreadcrumbList -->
   <script type="application/ld+json">
@@ -104,10 +105,21 @@
 
       <div class="hidden lg:flex items-center gap-7 text-[15px] text-slate-300">
         <a href="/#voor-wie" class="nav-link hover:text-white transition-colors">Voor wie</a>
-        <a href="/#diensten" class="nav-link hover:text-white transition-colors">Diensten</a>
-        <a href="/boekhouder-mkb.html" class="nav-link hover:text-white transition-colors">MKB</a>
+        <div class="relative group">
+          <a href="/#diensten" class="nav-link inline-flex items-center gap-1 hover:text-white transition-colors" aria-haspopup="true">Diensten <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity absolute left-1/2 -translate-x-1/2 top-full pt-4 z-50">
+            <div class="w-80 rounded-2xl border border-white/10 p-2 shadow-2xl shadow-black/50" style="background:rgba(12,21,36,0.98)">
+              <a href="/#pakketten" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding zzp &amp; eenmanszaak</span><span class="block text-xs text-slate-400">Vaste maandprijs vanaf &euro;85</span></a>
+              <a href="/boekhouder-mkb.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Boekhouding MKB &amp; BV</span><span class="block text-xs text-slate-400">Loon, VPB, jaarrekening en DGA</span></a>
+              <a href="/financiering-aanvragen.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Financiering via Qredits</span><span class="block text-xs text-slate-400">Wij zijn intermediair van Qredits</span></a>
+              <a href="/jaarcijfers-hypotheek-zzp.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Jaarcijfers voor je hypotheek</span><span class="block text-xs text-slate-400">Snel en correct voor zzp en DGA</span></a>
+              <a href="/kennismaking.html" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors"><span class="block font-display font-semibold text-white text-[15px]">Gratis kennismaking</span><span class="block text-xs text-slate-400">20 minuten, vrijblijvend</span></a>
+            </div>
+          </div>
+        </div>
         <a href="/#pakketten" class="nav-link hover:text-white transition-colors">Prijzen</a>
         <a href="/#werkwijze" class="nav-link hover:text-white transition-colors">Werkwijze</a>
+        <a href="/over-ons.html" class="nav-link hover:text-white transition-colors">Over ons</a>
         <a href="/blog/" class="nav-link hover:text-white transition-colors">Blog</a>
       </div>
 
@@ -126,10 +138,12 @@
   <div id="mobileMenu" class="hidden-menu lg:hidden absolute inset-x-0 top-[72px] glass-nav border-b border-white/10 px-5 py-6">
     <div class="flex flex-col gap-1 font-display font-semibold text-white text-lg">
       <a href="/#voor-wie" class="py-2.5 border-b border-white/10">Voor wie</a>
-      <a href="/#diensten" class="py-2.5 border-b border-white/10">Diensten</a>
-      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB</a>
       <a href="/#pakketten" class="py-2.5 border-b border-white/10">Prijzen</a>
+      <a href="/boekhouder-mkb.html" class="py-2.5 border-b border-white/10">MKB &amp; BV</a>
+      <a href="/financiering-aanvragen.html" class="py-2.5 border-b border-white/10">Financiering via Qredits</a>
+      <a href="/jaarcijfers-hypotheek-zzp.html" class="py-2.5 border-b border-white/10">Jaarcijfers voor je hypotheek</a>
       <a href="/#werkwijze" class="py-2.5 border-b border-white/10">Werkwijze</a>
+      <a href="/over-ons.html" class="py-2.5 border-b border-white/10">Over ons</a>
       <a href="/blog/" class="py-2.5 border-b border-white/10">Blog</a>
       <a href="/#contact" class="py-2.5">Contact</a>
     </div>
@@ -188,7 +202,7 @@
                 <span class="block font-display font-semibold uppercase tracking-[0.12em] text-[11px] text-slate-300">Instap</span>
                 <span class="mt-2 block font-display font-bold text-3xl text-white">&euro;85</span>
                 <span class="mt-1 block text-xs text-slate-300">/maand excl. btw</span>
-                <span class="mt-2 block text-xs text-slate-300">tot 200 boekingen</span>
+                <span class="mt-2 block text-xs text-slate-300">tot 200 facturen en bonnen</span>
               </label>
 
               <label id="card-plus" class="pakket-card relative block cursor-pointer rounded-2xl glass p-5 text-center transition-all hover:border-cyan/30 focus-within:ring-2 focus-within:ring-cyan ring-2 ring-cyan">
@@ -197,7 +211,7 @@
                 <span class="block font-display font-semibold uppercase tracking-[0.12em] text-[11px] text-slate-300">Plus</span>
                 <span class="mt-2 block font-display font-bold text-3xl gradient-text">&euro;115</span>
                 <span class="mt-1 block text-xs text-slate-300">/maand excl. btw</span>
-                <span class="mt-2 block text-xs text-slate-300">tot 350 boekingen</span>
+                <span class="mt-2 block text-xs text-slate-300">tot 350 facturen en bonnen</span>
               </label>
 
               <label id="card-groei" class="pakket-card relative block cursor-pointer rounded-2xl glass p-5 text-center transition-all hover:border-cyan/30 focus-within:ring-2 focus-within:ring-cyan">
@@ -205,7 +219,7 @@
                 <span class="block font-display font-semibold uppercase tracking-[0.12em] text-[11px] text-slate-300">Groei</span>
                 <span class="mt-2 block font-display font-bold text-3xl text-white">&euro;145</span>
                 <span class="mt-1 block text-xs text-slate-300">/maand excl. btw</span>
-                <span class="mt-2 block text-xs text-slate-300">tot 500 boekingen</span>
+                <span class="mt-2 block text-xs text-slate-300">tot 500 facturen en bonnen</span>
               </label>
 
               <label id="card-bv" class="pakket-card relative block cursor-pointer rounded-2xl glass p-5 text-center transition-all hover:border-violet/30 focus-within:ring-2 focus-within:ring-cyan">
@@ -414,7 +428,8 @@
     <div class="space-y-2">
       <p class="text-xs text-slate-300">Joan Muyskenweg 82, 1114 AN Amsterdam &middot; KvK 42002566 &middot; <a href="mailto:contact@fortly.nl" class="hover:text-cyan transition-colors">contact@fortly.nl</a> &middot; <a href="tel:+31202611285" class="hover:text-cyan transition-colors">020 261 1285</a></p>
       <p class="text-xs text-slate-400">&copy; <span id="year">2026</span> Fortly. Alle rechten voorbehouden.</p>
-      <p class="text-xs text-slate-600">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-300 transition-colors">Indufort Consulting</a></p>
+      <p class="text-xs text-slate-400">Intermediair van Qredits: <a href="/financiering-aanvragen.html" class="underline underline-offset-2 hover:text-slate-200 transition-colors">financiering aanvragen via Fortly</a></p>
+      <p class="text-xs text-slate-400">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-200 transition-colors">Indufort Consulting</a></p>
     </div>
   </div>
 </footer>
@@ -499,10 +514,14 @@
       if (res.ok) {
         form.style.display = 'none';
         const ok = document.getElementById('succes'); ok.classList.remove('hidden'); ok.focus();
+        const pakket = document.getElementById('pakket-hidden').value;
+        let weg = false;
+        const naarBedankt = function () { if (weg) return; weg = true; location.href = '/aangemeld.html?pakket=' + encodeURIComponent(pakket.split(',')[0]); };
         if (typeof gtag === 'function') {
-          gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD' });
-          gtag('event', 'generate_lead', { form: 'aanmelden', pakket: document.getElementById('pakket-hidden').value });
+          gtag('event', 'generate_lead', { form: 'aanmelden', pakket: pakket });
+          gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD', event_callback: naarBedankt });
         }
+        setTimeout(naarBedankt, 1200);
       } else {
         fout('Er is iets misgegaan bij het versturen. Probeer het opnieuw of bel ons op 020 261 1285.');
       }
@@ -511,7 +530,7 @@
     }
   });
 </script>
-<script src="/assets/fortly.js?v=20261203b"></script>
+<script src="/assets/fortly.js?v=20261203c"></script>
 <script async src="https://static.trustoo.nl/widget/widget_v2.js"></script>
 </body>
 </html>

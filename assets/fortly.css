@@ -202,3 +202,6 @@ a:focus-visible, button:focus-visible {
 .sticky-cta__secondary { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18); }
 @media (min-width: 640px) { .sticky-cta { display: none; } }
 @media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } }
+
+/* Mobiel menu dekkend: een geneste backdrop-filter blurt niet, waardoor de pagina erdoorheen schemerde */
+#mobileMenu { background: rgba(12, 21, 36, 0.98); }
