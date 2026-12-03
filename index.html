@@ -555,8 +555,9 @@
           <!-- video: Fortly in 24 seconden -->
           <div class="relative mx-auto max-w-xl rounded-3xl overflow-hidden ring-1 ring-white/15 shadow-2xl shadow-black/50 bg-ink aspect-video">
             <video id="fortlyVideo" class="w-full h-full object-cover" src="/assets/video/fortly-video.mp4" poster="/assets/video/fortly-video-poster.jpg" muted loop playsinline preload="none" aria-label="Fortly in 24 seconden: boekhouding, aangiftes en een vaste boekhouder voor een vaste maandprijs"></video>
-            <button id="fortlyVideoPlay" type="button" class="absolute inset-0 grid place-items-center bg-ink/20 hover:bg-ink/10 transition-colors" aria-label="Video afspelen: Fortly in 24 seconden">
-              <span class="inline-flex items-center gap-2.5 rounded-full bg-white/95 pl-4 pr-5 py-3 font-display font-semibold text-ink shadow-xl shadow-black/40"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Bekijk in 24 seconden</span>
+            <button id="fortlyVideoPlay" type="button" class="absolute bottom-3 left-3 inline-flex items-center gap-2 rounded-full glass-strong px-3.5 py-2 text-sm font-semibold text-white hover:border-cyan/30 transition-all" style="display:none" aria-label="Video afspelen: Fortly in 24 seconden">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+              <span>Afspelen</span>
             </button>
             <button id="fortlyVideoSound" type="button" class="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-full glass-strong px-3.5 py-2 text-sm font-semibold text-white hover:border-cyan/30 transition-all" aria-pressed="false">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path data-wave d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" style="display:none"/><path data-mute d="m23 9-6 6M17 9l6 6"/></svg>
@@ -761,7 +762,7 @@
         <div class="relative order-last lg:order-first fade">
           <div class="glow" style="inset:0;filter:blur(90px);background:radial-gradient(circle at 40% 40%,rgba(34,211,238,.15),transparent 62%);" aria-hidden="true"></div>
           <div class="relative blob-frame-2 aspect-[5/6] max-w-sm mx-auto ring-1 ring-white/10 shadow-2xl shadow-black/50">
-            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Sfeerbeeld van een overleg over een administratie" class="w-full h-full object-cover" loading="lazy" width="900" height="1080">
+            <img src="https://images.unsplash.com/photo-1616587224026-668840f26916?auto=format&fit=crop&w=900&q=80" alt="Gesprek aan tafel over de administratie" class="w-full h-full object-cover" loading="lazy" width="900" height="1080">
           </div>
         </div>
 
@@ -1008,18 +1009,19 @@
       btn.querySelector('[data-mute]').style.display = aan ? 'none' : '';
     }
     if (auto && 'IntersectionObserver' in window) {
-      if (play) play.hidden = true;
       new IntersectionObserver(function (entries) {
         entries.forEach(function (e) { if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); } });
       }, { threshold: 0.4 }).observe(v);
     } else {
       v.preload = 'none';
-      btn.hidden = true;
+      btn.style.display = 'none';
+      if (play) play.style.display = '';
       if (play) play.addEventListener('click', function () {
-        play.hidden = true; btn.hidden = false;
+        play.style.display = 'none'; btn.style.display = '';
         setSound(true); v.play();
         if (typeof gtag === 'function') gtag('event', 'video_play', { video: 'homepage', plek: 'hero' });
       });
+      v.addEventListener('click', function () { if (v.paused && play && play.style.display !== 'none') play.click(); });
     }
     btn.addEventListener('click', function () {
       setSound(v.muted);
