@@ -29,11 +29,11 @@
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  <link rel="stylesheet" href="/assets/tailwind.css?v=20261203c">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261207a">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/fortly.css?v=20261203c">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261207a">
 </head>
 
 <body class="font-body antialiased">
@@ -56,7 +56,7 @@
         </svg>
       </a>
 
-      <div class="hidden lg:flex items-center gap-7 text-[15px] text-slate-300">
+      <div class="hidden lg:flex items-center gap-5 xl:gap-7 whitespace-nowrap text-[15px] text-slate-300">
         <a href="/#voor-wie" class="nav-link hover:text-white transition-colors">Voor wie</a>
         <div class="relative group">
           <a href="/#diensten" class="nav-link inline-flex items-center gap-1 hover:text-white transition-colors" aria-haspopup="true">Diensten <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
@@ -74,10 +74,19 @@
         <a href="/#werkwijze" class="nav-link hover:text-white transition-colors">Werkwijze</a>
         <a href="/over-ons.html" class="nav-link hover:text-white transition-colors">Over ons</a>
         <a href="/blog/" class="nav-link hover:text-white transition-colors">Blog</a>
+        <div class="relative group">
+          <a href="https://ritten.fortly.nl/overzicht" class="nav-link inline-flex items-center gap-1.5 hover:text-white transition-colors" aria-haspopup="true" aria-label="Klantomgeving" title="Klantomgeving"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="hidden xl:inline">Klantomgeving</span> <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity absolute right-0 top-full pt-4 z-50">
+            <div class="w-72 rounded-2xl border border-white/10 p-2 shadow-2xl shadow-black/50" style="background:rgba(12,21,36,0.98)">
+              <p class="px-3.5 pt-2 pb-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">Tools voor klanten</p>
+              <a href="https://ritten.fortly.nl/overzicht" class="block rounded-xl px-3.5 py-2.5 hover:bg-white/[0.06] focus:bg-white/[0.06] transition-colors" data-plek="klantomgeving"><span class="block font-display font-semibold text-white text-[15px]">Rittenregistratie</span><span class="block text-xs text-slate-400">Je zakelijke ritten bijhouden</span></a>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="flex items-center gap-3">
-        <a href="/kennismaking.html" class="hidden lg:inline-flex items-center rounded-full glass px-5 py-2.5 text-sm font-semibold text-white hover:border-cyan/30 transition-all">Gratis kennismaking</a>
+        <a href="/kennismaking.html" class="hidden lg:inline-flex items-center whitespace-nowrap rounded-full glass px-5 py-2.5 text-sm font-semibold text-white hover:border-cyan/30 transition-all">Gratis kennismaking</a>
         <a href="/aanmelden.html" class="hidden sm:inline-flex items-center rounded-full px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">
           Start nu
         </a>
@@ -98,6 +107,8 @@
       <a href="/#werkwijze" class="py-2.5 border-b border-white/10">Werkwijze</a>
       <a href="/over-ons.html" class="py-2.5 border-b border-white/10">Over ons</a>
       <a href="/blog/" class="py-2.5 border-b border-white/10">Blog</a>
+      <p class="pt-4 pb-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500 font-sans">Klantomgeving</p>
+      <a href="https://ritten.fortly.nl/overzicht" class="py-2.5 border-b border-white/10" data-plek="klantomgeving">Rittenregistratie</a>
       <a href="/#contact" class="py-2.5">Contact</a>
     </div>
     <a href="/aanmelden.html" class="mt-5 inline-flex w-full justify-center items-center rounded-full px-5 py-3.5 font-semibold text-white bg-gradient-to-r from-accent to-violet">Start nu</a>
@@ -228,6 +239,7 @@
       <a href="/#faq" class="hover:text-cyan transition-colors">Veelgestelde vragen</a>
       <a href="/over-ons.html" class="hover:text-cyan transition-colors">Over ons</a>
       <a href="/blog/" class="hover:text-cyan transition-colors">Blog</a>
+      <a href="https://ritten.fortly.nl/overzicht" class="hover:text-cyan transition-colors" data-plek="klantomgeving">Klantomgeving: rittenregistratie</a>
       <a href="/financiering-aanvragen.html" class="hover:text-cyan transition-colors">Financiering aanvragen</a>
       <a href="/jaarcijfers-hypotheek-zzp.html" class="hover:text-cyan transition-colors">Jaarcijfers voor je hypotheek</a>
       <a href="/boekhoudkantoor-verkopen.html" class="hover:text-cyan transition-colors">Boekhoudkantoor verkopen</a>
@@ -244,6 +256,6 @@
   </div>
 </footer>
 
-<script src="/assets/fortly.js?v=20261203c"></script>
+<script src="/assets/fortly.js?v=20261207a"></script>
 </body>
 </html>
