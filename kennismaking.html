@@ -204,6 +204,7 @@
                   <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="situatie" value="BV of DGA" class="sr-only">BV of DGA</label>
                   <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="situatie" value="Mkb met personeel" class="sr-only">Mkb met personeel</label>
                   <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="situatie" value="Financiering nodig" class="sr-only">Financiering nodig</label>
+                  <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="situatie" value="Controller of CFO" class="sr-only">Controller of CFO</label>
                   <label class="relative cursor-pointer select-none rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-sm text-slate-200 transition-all hover:border-cyan/40 has-[:checked]:border-cyan has-[:checked]:bg-cyan/15 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cyan"><input type="radio" name="situatie" value="Jaarcijfers voor hypotheek" class="sr-only">Jaarcijfers voor hypotheek</label>
                 </div>
               </fieldset>
@@ -409,8 +410,8 @@
     ['utm_source','utm_medium','utm_campaign'].forEach(function (k) {
       var el = document.getElementById('f_' + k); if (el) el.value = params.get(k) || '';
     });
-    // Situatie voorselecteren via ?situatie=starten|zzp|vof|bv|mkb|financiering|hypotheek
-    var sitMap = { starten: 'Ik ga starten', zzp: 'Zzp of eenmanszaak', vof: 'VOF', bv: 'BV of DGA', mkb: 'Mkb met personeel', financiering: 'Financiering nodig', hypotheek: 'Jaarcijfers voor hypotheek' };
+    // Situatie voorselecteren via ?situatie=starten|zzp|vof|bv|mkb|financiering|controller|hypotheek
+    var sitMap = { starten: 'Ik ga starten', zzp: 'Zzp of eenmanszaak', vof: 'VOF', bv: 'BV of DGA', mkb: 'Mkb met personeel', financiering: 'Financiering nodig', controller: 'Controller of CFO', hypotheek: 'Jaarcijfers voor hypotheek' };
     var sit = sitMap[(params.get('situatie') || '').toLowerCase()];
     if (sit) { var r = form.querySelector('input[name="situatie"][value="' + sit + '"]'); if (r) r.checked = true; }
     var bron = document.getElementById('f_bron');
