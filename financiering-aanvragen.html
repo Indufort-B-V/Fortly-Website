@@ -16,6 +16,7 @@
     gtag('config', 'G-1XT407991C');
     gtag('config', 'AW-18076485002');
   </script>
+  <script defer src="/assets/openai-pixel.js?v=20261229a"></script>
   <title>Financiering aanvragen via Qredits-intermediair | Fortly</title>
   <link rel="canonical" href="https://www.fortly.nl/financiering-aanvragen.html" />
   <meta name="description" content="Financiering nodig als ondernemer of zzp'er? Fortly is intermediair van Qredits en helpt je met de aanvraag, je cijfers en je plan. Bedragen tot € 250.000." />
@@ -534,6 +535,7 @@
         okMsg.classList.remove('hidden');
         okMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
         if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'financiering-qredits' });
+        if (typeof oaiq === 'function') oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
       } catch (err) { fail(); }
     });
   })();
