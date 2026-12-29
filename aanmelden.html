@@ -10,6 +10,7 @@
     gtag('config', 'G-1XT407991C');
     gtag('config', 'AW-18076485002');
   </script>
+  <script defer src="/assets/openai-pixel.js?v=20261229a"></script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -529,6 +530,7 @@
         const pakket = document.getElementById('pakket-hidden').value;
         let weg = false;
         const naarBedankt = function () { if (weg) return; weg = true; location.href = '/aangemeld.html?pakket=' + encodeURIComponent(pakket.split(',')[0]); };
+        if (typeof oaiq === 'function') oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
         if (typeof gtag === 'function') {
           gtag('event', 'generate_lead', { form: 'aanmelden', pakket: pakket });
           gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD', event_callback: naarBedankt });

@@ -19,6 +19,7 @@
     gtag('config', 'G-1XT407991C');
     gtag('config', 'AW-18076485002');
   </script>
+  <script defer src="/assets/openai-pixel.js?v=20261229a"></script>
   <title>Boekhouder voor ZZP &amp; MKB in heel Nederland | Fortly, Vaste Prijs</title>
   <link rel="canonical" href="https://www.fortly.nl/" />
   <meta name="description" content="Boekhouder voor ZZP'ers en het MKB in heel Nederland. Vaste maandprijs vanaf €85, loonadministratie, BV en DGA, persoonlijk contact en actieve controllers. Onderdeel van Indufort." />
@@ -1124,6 +1125,7 @@
         form.classList.add('hidden');
         success.classList.remove('hidden');
         form.reset();
+        if (typeof oaiq === 'function') oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
         if (typeof gtag === 'function') {
           gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD' });
           gtag('event', 'generate_lead', { form: 'contact-homepage' });

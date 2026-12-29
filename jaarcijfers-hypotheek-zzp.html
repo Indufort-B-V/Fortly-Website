@@ -16,6 +16,7 @@
     gtag('config', 'G-1XT407991C');
     gtag('config', 'AW-18076485002');
   </script>
+  <script defer src="/assets/openai-pixel.js?v=20261229a"></script>
   <title>Jaarcijfers voor je hypotheek als zzp'er | Fortly</title>
   <link rel="canonical" href="https://www.fortly.nl/jaarcijfers-hypotheek-zzp.html" />
   <meta name="description" content="Hypotheek aanvragen als zzp'er of DGA? Fortly stelt je jaarcijfers op die de bank en de rekenexpert vragen. Helder, snel en met vaste contactpersoon." />
@@ -517,6 +518,7 @@
         if (!res.ok) return fout('Er is iets misgegaan. Probeer het opnieuw of bel 020 261 1285.');
         form.classList.add('hidden');
         var ok = document.getElementById('succes'); ok.classList.remove('hidden'); ok.focus();
+        if (typeof oaiq === 'function') oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
         if (typeof gtag === 'function') {
           gtag('event', 'conversion', { send_to: 'AW-18076485002/hUd8CJefsJkcEIqLxatD' });
           gtag('event', 'generate_lead', { form: 'jaarcijfers-hypotheek' });
