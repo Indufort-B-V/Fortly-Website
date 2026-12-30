@@ -123,7 +123,7 @@
   <url>
     <loc>https://www.fortly.nl/blog/auto-zzp-zakelijk-of-prive.html</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/blog/auto-zzp-zakelijk-of-prive.html"/>
-    <lastmod>2026-07-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -152,6 +152,27 @@
     <loc>https://www.fortly.nl/blog/wat-kost-een-boekhouder-zzp.html</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/blog/wat-kost-een-boekhouder-zzp.html"/>
     <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fortly.nl/blog/zzp-uurtarief-39-euro.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/blog/zzp-uurtarief-39-euro.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fortly.nl/blog/voorlopige-aanslag-2027-zzp.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/blog/voorlopige-aanslag-2027-zzp.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fortly.nl/blog/urencriterium-zzp.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.fortly.nl/blog/urencriterium-zzp.html"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
