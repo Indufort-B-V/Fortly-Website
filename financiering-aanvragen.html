@@ -8,15 +8,7 @@
     setTimeout(function () { if (!window.__fortlyFade) document.documentElement.classList.remove('js'); }, 2500);
   </script>
   <!-- Google tag -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1XT407991C"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-1XT407991C');
-    gtag('config', 'AW-18076485002');
-  </script>
-  <script defer src="/assets/openai-pixel.js?v=20261229a"></script>
+  <script defer src="/assets/meting.js?v=20261230a"></script>
   <title>Financiering aanvragen via Qredits-intermediair | Fortly</title>
   <link rel="canonical" href="https://www.fortly.nl/financiering-aanvragen.html" />
   <meta name="description" content="Financiering nodig als ondernemer of zzp'er? Fortly is intermediair van Qredits en helpt je met de aanvraag, je cijfers en je plan. Bedragen tot € 250.000." />
@@ -41,11 +33,11 @@
   <meta name="twitter:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&fit=crop&w=1200&q=70&fm=jpg" />
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/tailwind.css?v=20261230c">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=20261230d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/fortly.css?v=20261230b">
+  <link rel="stylesheet" href="/assets/fortly.css?v=20261230d">
   <!-- Structured Data: WebPage -->
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebPage","@id":"https://www.fortly.nl/financiering-aanvragen.html#webpage","url":"https://www.fortly.nl/financiering-aanvragen.html","name":"Financiering aanvragen via Fortly, intermediair van Qredits","description":"Financiering nodig als ondernemer of zzp'er? Fortly is intermediair van Qredits en helpt je met de aanvraag, je cijfers en je plan. Bedragen tot € 250.000.","inLanguage":"nl-NL","isPartOf":{"@id":"https://www.fortly.nl/#website"},"about":{"@id":"https://www.fortly.nl/financiering-aanvragen.html#service"}}
@@ -393,7 +385,7 @@
             <div><label for="f_doel" class="block text-sm font-medium text-slate-300 mb-1.5">Waarvoor heb je financiering nodig? (optioneel)</label><textarea id="f_doel" class="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 text-[16px] text-white placeholder-slate-400 focus:outline-none focus:border-cyan/50 focus:ring-2 focus:ring-cyan/20 transition-all resize-y min-h-[80px]" name="toelichting" placeholder="Bijv. een bedrijfsbus, een verbouwing of werkkapitaal."></textarea></div>
             <button type="submit" class="mt-1 inline-flex justify-center items-center gap-2 rounded-full px-7 py-4 font-semibold text-white bg-gradient-to-r from-accent to-violet hover:brightness-110 transition-all">Neem contact met mij op <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             <p id="formError" class="hidden text-sm text-red-400"></p>
-            <p class="text-xs text-slate-500 text-center leading-relaxed">Door te versturen ga je akkoord dat Fortly vertrouwelijk contact met je opneemt. We delen je gegevens niet met anderen, ook niet met Qredits, zonder jouw toestemming.</p>
+            <p class="text-xs text-slate-500 text-center leading-relaxed">Door te versturen ga je akkoord dat Fortly vertrouwelijk contact met je opneemt. We delen je gegevens niet met anderen, ook niet met Qredits, zonder jouw toestemming. <a href="/privacy.html" class="underline underline-offset-2 hover:text-white transition-colors">Lees onze privacyverklaring</a>.</p>
           </form>
           <div id="okMsg" class="hidden text-center py-8">
             <h3 class="font-display font-bold text-white text-xl">Bedankt, we hebben je bericht ontvangen</h3>
@@ -498,6 +490,7 @@
 
     <div class="space-y-2">
       <p class="text-xs text-slate-300">Joan Muyskenweg 82, 1114 AN Amsterdam &middot; KvK 42002566 &middot; <a href="mailto:contact@fortly.nl" class="hover:text-cyan transition-colors">contact@fortly.nl</a> &middot; <a href="tel:+31202611285" class="hover:text-cyan transition-colors">020 261 1285</a> &middot; <a href="https://wa.me/31202611285?text=Hoi%20Fortly%2C%20ik%20heb%20een%20vraag." target="_blank" rel="noopener" data-plek="footer" class="hover:text-cyan transition-colors">WhatsApp</a></p>
+      <p class="text-xs text-slate-300"><a href="/privacy.html" class="hover:text-cyan transition-colors">Privacy en cookies</a> &middot; <button type="button" data-cookie-instellingen class="hover:text-cyan transition-colors">Cookie-instellingen</button></p>
       <p class="text-xs text-slate-400">&copy; <span id="year">2026</span> Fortly. Alle rechten voorbehouden.</p>
       <p class="text-xs text-slate-400">Intermediair van Qredits: <a href="/financiering-aanvragen.html" class="underline underline-offset-2 hover:text-slate-200 transition-colors">financiering aanvragen via Fortly</a></p>
       <p class="text-xs text-slate-400">Een onderdeel van <a href="https://indufort.nl" class="underline underline-offset-2 hover:text-slate-200 transition-colors">Indufort Consulting</a></p>
@@ -505,7 +498,7 @@
   </div>
 </footer>
 
-<script src="/assets/fortly.js?v=20261230a"></script>
+<script src="/assets/fortly.js?v=20261230b"></script>
 <script>
   // Formulier: Formspree + bron/UTM
   (function () {
