@@ -68,7 +68,7 @@
   wa.innerHTML = waIcoon;
   document.body.appendChild(wa);
 
-  var uitgesloten = ['/aanmelden.html', '/kennismaking.html', '/bedankt.html', '/aangemeld.html', '/financiering-aanvragen.html',
+  var uitgesloten = ['/aanmelden.html', '/privacy.html', '/kennismaking.html', '/bedankt.html', '/aangemeld.html', '/financiering-aanvragen.html',
                      '/boekhoudkantoor-verkopen.html', '/jaarcijfers-hypotheek-zzp.html'];
   if (uitgesloten.indexOf(path) > -1 || !('IntersectionObserver' in window)) return;
 
