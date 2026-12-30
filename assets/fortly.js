@@ -57,6 +57,8 @@
     var sec = a.closest('[id]');
     var doel = a.getAttribute('href').indexOf('tel:') === 0 ? 'bellen' : a.href.indexOf('wa.me/') > -1 ? 'whatsapp' : (a.href.indexOf('kennismaking') > -1 ? 'kennismaking' : 'aanmelden');
     gtag('event', 'cta_click', { doel: doel, plek: a.dataset.plek || (sec ? sec.id : 'onbekend'), pagina: path });
+    // Zelfde namen als op de landingspagina's (assets/landing.js), zodat Analytics ze samen telt
+    if (doel === 'bellen' || doel === 'whatsapp') gtag('event', doel === 'bellen' ? 'phone_click' : 'whatsapp_click', { plek: a.dataset.plek || (sec ? sec.id : 'onbekend') });
   });
 
   // WhatsApp-knop: los rechtsonder vanaf tablet, op mobiel als icoon in de knoppenbalk
