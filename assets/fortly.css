@@ -200,8 +200,18 @@ a:focus-visible, button:focus-visible {
 }
 .sticky-cta__primary { flex: 1.4; background: linear-gradient(90deg, #007AFF, #8B5CF6); box-shadow: 0 8px 24px -10px rgba(0, 122, 255, .6); }
 .sticky-cta__secondary { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18); }
+.sticky-cta a.sticky-cta__wa { flex: 0 0 48px; padding: 0; background: #1FAF55; }
 @media (min-width: 640px) { .sticky-cta { display: none; } }
 @media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } }
 
 /* Mobiel menu dekkend: een geneste backdrop-filter blurt niet, waardoor de pagina erdoorheen schemerde */
 #mobileMenu { background: rgba(12, 21, 36, 0.98); }
+
+/* WhatsApp: zwevende knop (vanaf tablet), knop en voorbeeldgesprek */
+.wa-float { display: none; position: fixed; right: 1rem; bottom: 1.25rem; z-index: 40; width: 52px; height: 52px; border-radius: 9999px; background: #1FAF55; color: #fff; box-shadow: 0 10px 28px -8px rgba(0, 0, 0, .6); transition: filter .2s ease; }
+.wa-float:hover { filter: brightness(1.1); }
+@media (min-width: 640px) { .wa-float { display: grid; place-items: center; } }
+.wa-knop { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: 1rem 1.75rem; border-radius: 9999px; background: #15803D; color: #fff; font-weight: 600; transition: filter .2s ease; }
+.wa-knop:hover { filter: brightness(1.15); }
+.wa-bel { width: fit-content; max-width: 85%; padding: .65rem .9rem; border-radius: 1rem 1rem 1rem .25rem; background: rgba(255, 255, 255, .1); color: #F1F5F9; }
+.wa-bel--jij { margin-left: auto; border-radius: 1rem 1rem .25rem 1rem; background: #14532D; }
