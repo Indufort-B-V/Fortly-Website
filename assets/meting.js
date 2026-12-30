@@ -15,9 +15,61 @@
   }
   function script(src) { var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s); }
 
+  /* Herkomst: waar kwam deze bezoeker vandaan? Alleen bewaard na toestemming, 90 dagen.
+     'eerste' = eerste binnenkomst, 'laatste' = laatste keer via een andere site of advertentie. */
+  var HERKOMST = 'fortly_herkomst', HERKOMST_GELDIG = 90 * 864e5;
+  var VELDEN = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'];
+
+  function leesHerkomst() {
+    try {
+      var h = JSON.parse(localStorage.getItem(HERKOMST));
+      return h && Date.now() - h.laatste.op < HERKOMST_GELDIG ? h : null;
+    } catch (e) { return null; }
+  }
+  // Geeft null als de bezoeker van een andere pagina op fortly.nl komt
+  function dezeBinnenkomst() {
+    var p = new URLSearchParams(location.search), b = { pagina: location.pathname, op: Date.now() }, host = '';
+    VELDEN.forEach(function (v) { if (p.get(v)) b[v] = p.get(v).slice(0, 200); });
+    try { host = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (e) {}
+    if (b.utm_source) b.bron = b.utm_source + ' / ' + (b.utm_medium || 'onbekend');
+    else if (b.gclid || p.get('gbraid') || p.get('wbraid')) b.bron = 'google / cpc';
+    else if (p.get('oppref')) b.bron = 'chatgpt / cpc';
+    else if (host === location.hostname.replace(/^www\./, '') || /(^|\.)fortly\.nl$/.test(host)) return null;
+    else if (/(^|\.)google\.[a-z.]+$/.test(host) || /googlequicksearchbox/.test(host)) b.bron = 'google / gratis';
+    else if (/(^|\.)(bing\.com|duckduckgo\.com|ecosia\.org|search\.yahoo\.com)$/.test(host)) b.bron = host + ' / gratis';
+    else if (host) b.bron = host + ' / verwijzing';
+    else b.bron = 'direct';
+    return b;
+  }
+  function bewaarHerkomst(k) {
+    var b = dezeBinnenkomst(), h = leesHerkomst();
+    if (b && !k.advertenties) delete b.gclid;
+    if (!b || (h && b.bron === 'direct')) return; // direct overschrijft een bekende bron niet
+    try { localStorage.setItem(HERKOMST, JSON.stringify({ eerste: h ? h.eerste : b, laatste: b })); } catch (e) {}
+  }
+  // Vlak voor verzenden de herkomst toevoegen. Draait voor de afhandeling op de pagina zelf.
+  document.addEventListener('submit', function (e) {
+    var form = e.target, h = leesHerkomst();
+    if (!h || !/formspree\.io/.test(form.action)) return;
+    function zet(naam, waarde, alleenLeeg) {
+      var el = form.elements[naam];
+      if (!el) { el = document.createElement('input'); el.type = 'hidden'; el.name = naam; form.appendChild(el); }
+      if (!alleenLeeg || !el.value) el.value = waarde || '';
+    }
+    var bron = form.elements.bron;
+    if (!bron || !bron.value || bron.value === 'direct' || bron.value.indexOf(location.origin) === 0) zet('bron', h.laatste.bron);
+    // Alleen aanvullen als deze pagina zelf geen campagne in de link had, anders mengen we twee bezoeken
+    var eigen = VELDEN.some(function (v) { return form.elements[v] && form.elements[v].value; });
+    if (!eigen) VELDEN.forEach(function (v) { if (h.laatste[v]) zet(v, h.laatste[v], true); });
+    zet('binnengekomen_op', h.laatste.pagina);
+    zet('eerste_bron', h.eerste.bron + (h.eerste.utm_campaign ? ' (' + h.eerste.utm_campaign + ')' : ''));
+    zet('eerste_bezoek', new Date(h.eerste.op).toLocaleDateString('nl-NL'));
+  }, true);
+
   function start(k) {
     if (geladen || !(k.statistiek || k.advertenties)) return;
     geladen = true;
+    bewaarHerkomst(k);
     var ad = k.advertenties ? 'granted' : 'denied';
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () {
@@ -48,7 +100,7 @@
       });
     });
     [localStorage, sessionStorage].forEach(function (o) {
-      Object.keys(o).forEach(function (n) { if (/^(_gcl|oaiq)/.test(n)) o.removeItem(n); });
+      Object.keys(o).forEach(function (n) { if (/^(_gcl|oaiq|fortly_herkomst)/.test(n)) o.removeItem(n); });
     });
   }
 
