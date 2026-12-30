@@ -72,11 +72,11 @@
     melding.className = 'cookies'; melding.setAttribute('aria-label', 'Cookies'); melding.tabIndex = -1;
     melding.innerHTML =
       '<p class="cookies__kop">Wij gebruiken cookies</p>' +
-      '<p class="cookies__tekst">Daarmee verbeteren we onze website en stemmen we onze advertenties beter op je af. Jij kiest wat je goed vindt. <a href="/privacy.html#cookies">Lees meer</a></p>' +
+      '<p class="cookies__tekst">Jij kiest welke. <a href="/privacy.html#cookies">Lees meer</a></p>' +
       '<div class="cookies__keuzes" hidden>' +
       '<label><input type="checkbox" checked disabled> <span><b>Noodzakelijk</b> Onthoudt je keuze</span></label>' +
       '<label><input type="checkbox" data-k="statistiek"> <span><b>Statistieken</b> Google Analytics</span></label>' +
-      '<label><input type="checkbox" data-k="advertenties"> <span><b>Advertenties</b> Google Ads en OpenAI</span></label></div>' +
+      '<label><input type="checkbox" data-k="advertenties"> <span><b>Marketing</b> Google Ads en OpenAI</span></label></div>' +
       '<div class="cookies__knoppen"><button type="button" data-a="nee">Weigeren</button><button type="button" data-a="ja">Accepteren</button></div>' +
       '<button type="button" class="cookies__zelf" data-a="zelf" aria-expanded="false">Zelf kiezen</button>';
     document.body.appendChild(melding);

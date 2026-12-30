@@ -229,7 +229,7 @@ a:focus-visible, button:focus-visible {
   .reviews__rij { padding: 0 1.25rem 0 0; }
   .reviews__rij--kopie { display: flex; }
   .reviews__pauze { display: inline; }
-  .reviews__baan { animation: reviews-loop 50s linear infinite; }
+  .reviews__baan { animation: reviews-loop 60s linear infinite; }
   .reviews:hover .reviews__baan, .reviews:focus .reviews__baan, .reviews.is-gepauzeerd .reviews__baan { animation-play-state: paused; }
 }
 @keyframes reviews-loop { to { transform: translateX(-50%); } }
