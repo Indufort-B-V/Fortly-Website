@@ -71,8 +71,8 @@
     melding = document.createElement('section');
     melding.className = 'cookies'; melding.setAttribute('aria-label', 'Cookies'); melding.tabIndex = -1;
     melding.innerHTML =
-      '<p class="cookies__kop">Mogen we cookies plaatsen?</p>' +
-      '<p class="cookies__tekst">Zo zien we hoe de site gebruikt wordt en welke advertenties werken. We gebruiken Google en OpenAI. Zonder toestemming werkt de site ook gewoon. <a href="/privacy.html#cookies">Lees meer</a></p>' +
+      '<p class="cookies__kop">Wij gebruiken cookies</p>' +
+      '<p class="cookies__tekst">Daarmee verbeteren we onze website en stemmen we onze advertenties beter op je af. Jij kiest wat je goed vindt. <a href="/privacy.html#cookies">Lees meer</a></p>' +
       '<div class="cookies__keuzes" hidden>' +
       '<label><input type="checkbox" checked disabled> <span><b>Noodzakelijk</b> Onthoudt je keuze</span></label>' +
       '<label><input type="checkbox" data-k="statistiek"> <span><b>Statistieken</b> Google Analytics</span></label>' +
